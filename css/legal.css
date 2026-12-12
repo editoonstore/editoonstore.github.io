@@ -1,0 +1,333 @@
+#siteMain.termsMain{
+    background-color: #bab2cd;
+    position: relative;
+    padding-bottom: 0px;
+}
+
+/* .bgackgroundFooter{
+    width: 100%;
+    height: 165px;
+    background-image: url(../icons/curve-footer.png);
+    background-position: bottom center;z-index: 2;
+    position: relative;
+} */
+
+.cloudsContainer{
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 12.5%;
+}
+
+
+
+.cloudsContainer.left{
+    left: 0;
+}
+
+.cloudsContainer.right{
+    right: 0;
+}
+
+.termsSec{
+    margin-top: 100px;
+}
+
+.containerTerms{
+    width: 75%;
+}
+
+.articleTerms{
+    width: 100%;
+    margin: 0 auto;
+    background-color: #E6E3EC;
+    border-radius: 50px;
+    padding: 50px 100px;
+}
+
+.termsTitle{
+    font-size: 45px;
+    font-style: italic;
+    margin-bottom: 70px;
+}
+
+.innerTermsTitle{
+    font-size: 50px;
+    font-style: normal;
+    margin-top: 5px;
+}
+
+.subtitleForms{
+    margin-top: 70px;
+    text-align: left;
+    font-size: 25px;
+}
+
+.groupTextTerms{
+    width: 100%;
+    margin-top: 25px;
+    text-align: left;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.groupTextTerms b, .groupTextTerms strong{
+    font-family: 'Mostardesign-FilsonSoft-Bold', Helvetica, Arial, "sans-serif";
+}
+
+.groupTextTerms ul{
+    width: 100%;
+}
+
+.groupTextTerms li{
+    padding-left: 35px;
+    position: relative;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.titleGroupTerms{
+    width: 100%;
+    background-color: #CFCADB;
+    padding: 15px 20px;
+    /* margin-bottom: 5px; */
+    cursor: pointer;
+    transition: all .5s ease-in-out;
+}
+
+
+.miniTitleTerms{
+    font-size: 20px;
+    width: calc(100% - 40px);    
+    /* margin-bottom: 20px; */
+}
+
+.iconPlus{
+    width: 25px;
+    height: 25px;
+    background-image: url(../icons/mas.png);
+    transition: all .5s ease-in-out;
+}
+
+.active .iconPlus{
+    background-image: url(../icons/menos.png);
+}
+
+.infoContGroupTerms{
+    width: 100%;
+    background-color: #CFCADB;
+    padding: 0px 20px;
+    max-height: 0;
+    transform-origin: top;
+    overflow: hidden;
+    transition: all .5s ease-in-out;
+}
+
+.infoContGroupTerms p {
+    margin-bottom: 15px;
+}
+
+.groupTextTerms.active .infoContGroupTerms{
+    max-height: 500px;
+    padding: 15px 20px;
+}
+
+.innerTextTerms{
+    font-size: 16px;
+    line-height: 1.3;
+    opacity: 0;
+    transition: all .5s ease-in-out;
+}
+
+.groupTextTerms.active .innerTextTerms{
+    opacity: 1;
+}
+
+.ulTerms{
+    width: 100%;
+}
+
+.groupTextTerms ul {
+    width: 100%;
+}
+
+.pointListTems{
+    padding-left: 35px;
+    position: relative;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.groupTextTerms li{
+    padding-left: 35px;
+    position: relative;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.groupTextTerms li::after{
+    content: "";
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    background-color: #2a1d65;
+    border-radius: 50%;
+    left: 0px;
+    top: 7px;
+}
+.termsMain .maskWaves{
+    -webkit-mask-image: url(../icons/curve-7.svg);
+    mask-image: url(../icons/curve-7.svg);
+}
+
+.containerButtonsTerms{
+    width: 80%;
+    margin: 0 auto;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btnTerms{
+    width: 45%;
+}
+
+.noSelected.btnTerms{
+    color: #7a729f;
+}
+
+.termsMain .ilustrationProducts-3 .innerIlustration{
+    background-image: url(../icons/devolucionesIcon.png);
+}
+
+.termsMain .ilustrationProducts-1 .innerIlustration{
+    background-image: url(../icons/avenaTerms.png);
+}
+
+/* .termsMain .ilustrationProducts-1{
+    width: 15%;
+    vertical-align: middle;
+} */
+
+.termsMain .ilustrationProducts-3{
+    vertical-align: middle;
+}
+
+.termsMain .ilustrationProducts-4{
+    width: 16%;
+    vertical-align: bottom;
+    position: relative;
+    bottom: 25px;
+}
+
+.termsMain .ilustrationProducts-4 .innerIlustration{
+    background-image: url(../icons/huevoTerms.png);
+}
+
+.termsMain .cloudHeroProducts-1{
+    top: -45%;
+    left: 75%;
+}
+.termsMain .cloudHeroProducts-2{
+    top: -45%;
+    left: -75%;
+}
+.termsMain .cloudHeroProducts-3{
+    top: -70%;
+    left: -130%;
+}
+
+.termsMain .cloudMoonProducts-2{
+    right: -130%;
+    top: -70%;
+}
+
+.termsMain .cloudMoonProducts-3{
+    left: 160%;
+    top: 5%;
+}
+
+.termsMain .cloudMoonProducts-4{
+    right: -90%;
+    bottom: -20%;
+}
+
+.termsMain .ilustrationProducts-1 .innerIlustration .wingedProduct.winged-2{
+    top: initial;
+    left: -75%;
+    bottom: -30%;
+}
+.termsMain .ilustrationProducts-3 .innerIlustration .wingedProduct.winged-2{
+    top: 85%;
+    left: 85%;
+    
+}
+
+#siteFooter{
+    position: relative;
+}
+
+/* ========================== */
+
+
+@media only screen and (max-width: 768px){
+    .termsSec{
+        margin-top: 30px;
+    }
+    .containerTerms{
+        width: 80%;
+    }
+
+    .articleTerms{
+        padding: 40px;
+    }
+
+    .termsTitle{
+        margin-bottom: 40px;
+        font-size: 35px;
+    }
+
+    .innerTermsTitle{
+        font-size: 40px;
+    }
+
+    .termsMain .cloudHeroProducts-1{
+        left: 345%;
+    }
+
+    .termsMain .cloudHeroProducts-2 {
+        top: -70%;
+        left: 165%;
+    }
+
+}
+
+@media only screen and (max-width: 520px){
+    .containerTerms{
+        width: 90%;
+    }
+
+    .articleTerms{
+        padding: 30px;
+    }
+
+    .termsTitle{
+        margin-bottom: 25px;
+        font-size: 25px;
+    }
+
+    .innerTermsTitle{
+        font-size: 30px;
+    }
+
+    .iconPlus{
+        width: 20px;
+        height: 20px;
+    }
+
+    .termsMain .ilustrationProducts-1 {
+        width: 30%;
+    }
+
+}

@@ -1,0 +1,931 @@
+body.homeClass {
+    background-color: transparent !important;
+}
+
+.sectionHeroOats {
+    position: relative;
+    width: 100%;
+    background-color: transparent;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    padding: 50px 0 0;
+}
+
+.sectionHeroOats:after {
+    content: none;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    z-index: 0;
+    background-color: transparent;
+    display: none;
+}
+
+.sectionHeroOats img {
+    width: 100%;
+}
+
+.oatsBgLayer {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    pointer-events: none;
+    z-index: 1; /* Detrás del canvas y de los muñequitos */
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-size: 100% 100%;
+    mask-size: 100% 100%;
+}
+
+.decorInstructionsCloud picture,
+.decorInstructionsCloud img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.oatsLayerMid {
+    top: 0;
+    height: calc(50% + 2px);
+    background-image: url(../icons/overnight/onda.png);
+    background-size: contain;
+    background-position: bottom center;
+    background-repeat: no-repeat;
+}
+
+/* 3. Capa Onda Inferior / Suelo */
+.oatsLayerBottom {
+    bottom: 0;
+    height: 38%;
+    background-color: #d1ceed;
+    -webkit-mask-image: var(--waveBottomSvg);
+    mask-image: var(--waveBottomSvg);
+    -webkit-mask-position: bottom center;
+    mask-position: bottom center;
+}
+
+/* Lienzo de elementos al frente */
+.oatsCanvas {
+    position: relative;
+    width: 100%;
+    max-width: 1920px;
+    height: 100vh;
+    z-index: 3;
+}
+
+/* Posicionamiento base */
+.itemPos {
+    position: absolute;
+    z-index: 2;
+}
+
+/* Cajas temporales (Placeholders) */
+.boxPlaceholder {
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.28);
+    border: 2px dashed rgba(27, 36, 64, 0.6);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 10px;
+    box-sizing: border-box;
+    backdrop-filter: blur(2px);
+    transition: transform 0.2s ease;
+}
+
+.boxPlaceholder span {
+    font-size: clamp(10px, 0.9vw, 13px);
+    font-weight: 700;
+    color: #1b2440;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+
+/* 1. Proporciones y Ubicación: Título Superior */
+.oatsTitleArt {
+    top: 2%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 32%;
+    max-width: 520px;
+    min-width: 260px;
+    z-index: 1;
+}
+.aspectTitle {
+    aspect-ratio: 500 / 220;
+}
+
+.decorLeftCloudBubble {
+    top: 5%;
+    left: 2.5%;
+    width: 200px;
+    height: 90px;
+}
+
+/* 2. Proporciones y Ubicación: Tobogán + Vaso */
+.decorTobogan {
+    top: calc(90px + 8%);
+    left: 0;
+    width: 27%;
+    max-width: 480px;
+}
+
+.decorTobogan img {
+    position: relative;
+    left: -50%;
+    width: 150%;
+}
+
+.decorLeftFloor {
+    top: 75%;
+    left: 45%;
+    width: 70%;
+    max-width: 540px;
+}
+
+.aspectTobogan {
+    aspect-ratio: 460 / 640;
+}
+
+/* 3. Proporciones y Ubicación: Muñeco Oso */
+.decorKidBear {
+    top: 8%;
+    left: 21%;
+    width: 12%;
+    max-width: 220px;
+}
+.aspectBear {
+    aspect-ratio: 220 / 180;
+}
+
+.decorMiddleRightCloud {
+    top: 0%;
+    right: 33%;
+    width: 75px;
+}
+.decorRightCloud {
+    top: 8%;
+    right: 25%;
+    width: 120px;
+}
+
+/* 4. Proporciones y Ubicación: Nube Instrucciones */
+.decorInstructionsCloud {
+    top: 5%;
+    right: 5%;
+    width: 25%;
+    max-width: 400px;
+    min-width: 230px;
+}
+.aspectCloud {
+    aspect-ratio: 380 / 480;
+}
+
+/* 5. Proporciones y Ubicación: Bloque Central de Productos */
+.oatsProductsPlaceholder {
+    top: 28%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 46%;
+    max-width: 780px;
+    z-index: 5;
+}
+.aspectProducts {
+    aspect-ratio: 760 / 460;
+    background: rgba(255, 255, 255, 0.45);
+    border-color: #0c1538;
+}
+
+/* 6. Proporciones y Ubicación: Muñeco Llorando */
+.decorKidCrying {
+    bottom: 20%;
+    left: 40%;
+    width: 7%;
+}
+.aspectCrying {
+    aspect-ratio: 100 / 140;
+}
+
+/* 7. Proporciones y Ubicación: Muñeco Suelo + Garra */
+.decorKidFloor {
+    top: 100%;
+    right: -10%;
+    width: 200%;
+}
+.aspectFloor {
+    aspect-ratio: 300 / 150;
+}
+
+/* Contenedor del Slick */
+.oatsSlickFade {
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Evitar parpadeos antes de que Slick inicie */
+.oatsSlickFade:not(.slick-initialized) {
+    display: flex;
+    overflow: hidden;
+}
+.oatsSlickFade:not(.slick-initialized) .oatsSlideItem:nth-child(n + 2) {
+    display: none;
+}
+
+/* Slide 1: 3 Productos */
+.triProductGrid {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    width: 100%;
+}
+
+.potSingleCard {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.potVisualBox {
+    position: relative;
+    width: 100%;
+    max-width: 220px;
+    margin: 0 auto;
+}
+
+.aspectPot {
+    aspect-ratio: 220 / 190;
+}
+
+/* Badge X6 */
+.badgeOatsX6 {
+    position: absolute;
+    left: -4px;
+    bottom: 12px;
+    z-index: 3;
+    background-color: #121c3d;
+    color: #ffffff;
+    font-weight: 900;
+    font-size: 13px;
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    clip-path: polygon(
+        50% 0%,
+        65% 10%,
+        85% 10%,
+        90% 30%,
+        100% 50%,
+        90% 70%,
+        85% 90%,
+        65% 90%,
+        50% 100%,
+        35% 90%,
+        15% 90%,
+        10% 70%,
+        0% 50%,
+        10% 30%,
+        15% 10%,
+        35% 10%
+    );
+}
+
+/* Información de textos y botón */
+.potDataInfo,
+.comboDataInfo {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.potLineSub {
+    font-size: 13px;
+    color: #212c4c;
+    font-weight: 600;
+}
+
+.potLineTitle {
+    font-size: 20px;
+    font-weight: 900;
+    color: #272760;
+    margin: 2px 0 10px;
+}
+
+.potLinePrice {
+    font-size: 18px;
+    font-weight: 800;
+    color: #272760;
+    margin-bottom: 10px;
+}
+
+.btnOatsBuy {
+    background-color: #0f165f;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 22px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+    font-family: "Mostardesign-FilsonSoft-Regular", Helvetica, Arial, "sans-serif";
+}
+
+.btnOatsBuy:hover {
+    background-color: #22326b;
+    transform: scale(1.05);
+}
+
+/* Slide 2: Combo Único */
+.comboWrapperCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+}
+
+.comboVisualBox {
+    position: relative;
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.aspectCombo {
+    aspect-ratio: 440 / 250;
+}
+
+/* =========================================================
+   HERO AVENA TRASNOCHADA: ANIMACIONES
+   Orden: variables → keyframes → entradas → ambiente →
+          personajes → productos → utilidades
+   ========================================================= */
+
+/* ---------- Variables ---------- */
+.sectionHeroOats {
+  --oatsInk: #2b2563;
+}
+
+/* =========================================================
+   KEYFRAMES
+   ========================================================= */
+
+/* Flotación suave (nubes) */
+@keyframes floatY {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-14px); }
+}
+
+/* Respiración del tobogán */
+@keyframes breathe {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.02); }
+}
+
+/* Respiración del piso / garra */
+@keyframes floorBreath {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50%      { transform: translateY(-2px) scale(1.012); }
+}
+
+/* "Z z z" del tobogán */
+@keyframes zzz {
+  0%   { opacity: 0; transform: translate(0, 0) scale(.6); }
+  30%  { opacity: 1; }
+  100% { opacity: 0; transform: translate(30px, -60px) scale(1.2); }
+}
+
+/* Cabeceo del niño con el peluche (usa `rotate`) */
+@keyframes drowsyNod {
+  0%, 35%, 100% { rotate: 0deg; }
+  52%, 60%      { rotate: 2.8deg; }   /* la cabeza se cae */
+  66%           { rotate: -1deg; }    /* se sobresalta */
+  76%           { rotate: 0deg; }
+}
+
+/* Respiración del niño (usa `scale`) */
+@keyframes sleepyBreath {
+  0%, 100% { scale: 1 1; }
+  50%      { scale: 1 1.012; }
+}
+
+/* Entradas */
+@keyframes titleIn {
+  from { opacity: 0; transform: translateY(20px) scale(.96); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes cardUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* =========================================================
+   ENTRADA AL CARGAR
+   ========================================================= */
+.oatsTitleArt img {
+  animation: titleIn 1s cubic-bezier(.2, .8, .2, 1) both;
+}
+
+/* =========================================================
+   AMBIENTE (nubes y decorado)
+   ========================================================= */
+.decorLeftCloudBubble img  { animation: floatY 7s ease-in-out infinite; }
+.decorMiddleRightCloud img { animation: floatY 9s ease-in-out infinite -3s; }
+.decorRightCloud img       { animation: floatY 8s ease-in-out infinite -5s; }
+
+.decorInstructionsCloud .imgInstructions {
+  animation: floatY 10s ease-in-out infinite;
+}
+
+.decorTobogan > img {
+  transform-origin: 60% 90%;
+  animation: breathe 4s ease-in-out infinite;
+}
+
+.decorTobogan::after {
+  content: "Z z z";
+  position: absolute;
+  left: 23%;
+  top: 0;
+  font: italic 700 22px sans-serif;
+  letter-spacing: 6px;
+  color: var(--oatsInk);
+  pointer-events: none;
+  animation: zzz 3.5s ease-in infinite;
+}
+
+/* =========================================================
+   PERSONAJES
+   ========================================================= */
+
+/* Piso + garra */
+.decorKidFloor img {
+  transform-origin: 50% 100%;
+  animation: floorBreath 5s ease-in-out infinite;
+}
+
+/* Niño con el peluche: cabecea de sueño */
+.decorKidCrying img {
+  transform-origin: 50% 100%;
+  animation:
+    drowsyNod 7s ease-in-out infinite,
+    sleepyBreath 4.3s ease-in-out infinite;
+}
+
+/* Niño con el oso (.decorKidBear):
+   se mueve 100% por JS (transform en el img).
+   No poner animaciones CSS aquí. */
+
+/* =========================================================
+   PRODUCTOS
+   ========================================================= */
+.potSingleCard {
+  animation: cardUp .8s ease both;
+}
+.potSingleCard:nth-child(1) { animation-delay: .2s; }
+.potSingleCard:nth-child(2) { animation-delay: .4s; }
+.potSingleCard:nth-child(3) { animation-delay: .6s; }
+
+.potSingleImg {
+  transition: transform .4s ease;
+}
+.potSingleCard:hover .potSingleImg {
+  transform: translateY(-8px) rotate(-3deg) scale(1.05);
+}
+
+.btnOatsBuy {
+  transition: transform .2s, box-shadow .2s;
+}
+.btnOatsBuy:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(20, 20, 90, .35);
+}
+.btnOatsBuy:active {
+  transform: scale(.96);
+}
+
+/* =========================================================
+   UTILIDADES
+   ========================================================= */
+
+/* Pausa todo cuando el hero no está en pantalla */
+.sectionHeroOats:not(.isVisible) .itemPos img,
+.sectionHeroOats:not(.isVisible) .decorTobogan::after {
+  animation-play-state: paused;
+}
+
+/* =========================================================
+   CAPAS (de atrás hacia adelante)
+   0  fondo (ondas)
+   1  decorado y personajes
+   2  oso volador
+   3  título y productos (slick)
+   ========================================================= */
+
+/* Base: todo el decorado queda por debajo del oso */
+.sectionHeroOats .itemPos {
+  z-index: 1;
+}
+
+/* El oso pasa por encima del decorado... */
+.sectionHeroOats .decorKidBear {
+  z-index: 2;
+}
+
+/* ...pero por detrás del título y del slick */
+.sectionHeroOats .oatsTitleArt,
+.sectionHeroOats .oatsProductsPlaceholder {
+  z-index: 3;
+}
+
+/* 4. Muñeco Oso (se posiciona flotando a la izquierda bajo el título) */
+
+@keyframes bearFloat {
+  0%, 100% { translate: 0 6px;   rotate: -.8deg; }
+  50%      { translate: 0 -14px; rotate: .8deg; }
+}
+
+/* Agranda y achica muy sutil, con otro ritmo para que no se note el loop */
+@keyframes bearScale {
+  0%, 100% { scale: .97; }
+  50%      { scale: 1.05; }
+}
+
+.decorKidBear img {
+  transform-origin: 55% 60%;
+  animation:
+    bearFloat 7s ease-in-out infinite,
+    bearScale 5.3s ease-in-out infinite;
+}
+
+/* Accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+  .sectionHeroOats *,
+  .sectionHeroOats *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+    .sectionHeroOats * { animation: none !important; transition: none !important; }
+  }
+
+@media (max-width: 1366px) {
+    .sectionHeroOats {
+        padding-top: 70px;
+    }
+
+    .decorInstructionsCloud {
+        top: 10%;
+        right: 2%;
+    }
+
+    .decorKidFloor {
+        top: 100%;
+        right: -10%;
+        width: 200%;
+    }
+
+    .decorKidCrying {
+        bottom: 13%;
+        left: 38%;
+        width: 9%;
+    }
+
+    .decorTobogan {
+        top: calc(90px + 8%);
+        left: 0;
+        width: 29%;
+        max-width: 480px;
+    }
+
+    .decorKidBear {
+        top: 8%;
+        left: 18%;
+        width: 14%;
+        max-width: 220px;
+    }
+
+    .oatsProductsPlaceholder {
+        top: 23%;
+        width: 40%;
+    }
+
+    .decorMiddleRightCloud {
+        top: 0%;
+        right: 30%;
+        width: 60px;
+    }
+
+    .decorRightCloud {
+        top: 8%;
+        right: 18%;
+        width: 100px;
+    }
+
+    .decorLeftCloudBubble {
+        top: 10%;
+        left: 2.5%;
+        width: 130px;
+        height: 90px;
+    }
+}
+
+/* Adaptabilidad para móviles y tablets */
+@media (max-width: 991px) {
+    .btnOatsBuy {
+        font-size: 11px;
+    }
+
+    .decorKidFloor {
+        top: 115%;
+        right: -10%;
+        width: 200%;
+    }
+
+    .decorKidCrying {
+        bottom: 23%;
+        left: 38%;
+        width: 10%;
+    }
+    .decorTobogan {
+        top: calc(90px + 8%);
+        left: -5%;
+        width: 33%;
+        max-width: 480px;
+    }
+    .decorRightCloud {
+        top: 6%;
+        right: 21%;
+        width: 100px;
+    }
+
+    .decorLeftCloudBubble {
+        top: 7%;
+        left: 2.5%;
+        width: 130px;
+        height: 90px;
+    }
+    .specialWaves {
+        background-color: var(--data-color-hover);
+    }  
+
+}
+
+
+@media (max-width: 991px) {
+    .triProductGrid {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+    .potSingleCard {
+        flex: 0 0 45%;
+    }
+    .badgeOatsX6 {
+        width: 32px;
+        height: 32px;
+        font-size: 11px;
+    }
+    .oatsCanvas {
+        height: auto;
+        min-height: auto;
+        padding: 30px 15px 50px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .oatsTitleArt {
+        width: 85%;
+    }
+
+    .oatsProductsPlaceholder {
+        width: 100%;
+    }
+
+    .decorInstructionsCloud {
+        width: 90%;
+    }
+
+    /* Ocultos en pantallas reducidas para evitar traslapes */
+    .decorTobogan,
+    .decorKidBear,
+    .decorKidCrying,
+    .decorKidFloor {
+        display: none;
+    }
+    /* 1. Contenedor y fondo */
+      
+    .sectionHeroOats {
+        padding: 40px 10px 0px;
+    }
+    .oatsCanvas {
+        height: auto;
+        min-height: auto;
+        max-height: none;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+    }
+
+    /* Ajuste de las máscaras de fondo */
+    .oatsLayerMid {
+        height: 30%;
+        top: 0%;
+    }
+
+    .sectionHeroOats:after {
+        height: 70%;
+    }
+    .oatsLayerBottom {
+        height: 28%;
+    }
+
+    /* 2. Reseteo general de posicionamiento absoluto a flujo */
+    .itemPos {
+        position: relative;
+    }
+
+    /* 3. Título Principal */
+    .oatsTitleArt {
+        width: 90%;
+        max-width: initial;
+        margin: 0 auto 15px;
+        order: 1;
+        left: initial;
+        top: initial;
+        transform: none;
+    }
+
+    .decorLeftCloudBubble {
+        top: 3%;
+        left: -70px;
+        position: absolute;
+    }
+
+
+    .decorKidBear {
+        display: block !important;
+        position: absolute !important;
+        top: 22% !important;
+        left: -4% !important;
+        width: 23% !important;
+        max-width: initial;
+        z-index: 4;
+    }
+
+    .decorRightCloud {
+        position: absolute;
+        top: 10%;
+        right: -50px;
+        width: 120px;
+    }
+
+    .decorMiddleRightCloud {
+        position: absolute;
+        top: 3%;
+        right: 7%;
+    }
+
+    /* 5. Slider de Productos */
+    .oatsProductsPlaceholder {
+        width: 100%;
+        max-width: 530px;
+        margin: 20px 0 0px;
+        order: 2;
+        z-index: 5;
+        top: initial;
+        left: initial;
+        transform: none;
+    }
+
+    .triProductGrid {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 6px;
+    }
+
+    .potSingleCard {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .badgeOatsX6 {
+        width: 26px;
+        height: 26px;
+        font-size: 9px;
+        bottom: 4px;
+        left: -2px;
+    }
+
+    .potLineSub {
+        font-size: 9px;
+    }
+
+    .potLineTitle {
+        font-size: 13px;
+        margin: 1px 0;
+    }
+
+    .potLinePrice {
+        font-size: 12px;
+        margin: 8px 0;
+    }
+
+    .btnOatsBuy {
+        padding: 5px 8px;
+        font-size: 9.5px;
+        white-space: nowrap;
+        border-radius: 14px;
+    }
+
+    /* 6. Nube de Instrucciones (centrada abajo) */
+    .decorInstructionsCloud {
+        width: 95%;
+        max-width: initial;
+        margin: 0px auto 0;
+        order: 3;
+        z-index: 3;
+        top: initial;
+        right: initial;
+        left: initial;
+    }
+
+    /* 7. Muñequito Llorando (flotando a la derecha inferior) */
+    .decorKidCrying {
+        display: block !important;
+        position: absolute !important;
+        bottom: 0% !important;
+        right: 4% !important;
+        left: unset !important;
+        width: 16% !important;
+        /* max-width: 55px; */
+        z-index: 6;
+    }
+
+    /* 8. Ocultar elementos que no van en mobile */
+    .decorTobogan,
+    .decorKidFloor,
+    .decorKidCrying {
+        display: none !important;
+    }
+
+    .decorLeftCloudBubble {
+    }
+}
+
+@media (max-width: 576px) {
+    .decorLeftCloudBubble {
+        top: 3%;
+        left: -90px;
+        position: absolute;
+    }
+
+    .decorRightCloud {
+        position: absolute;
+        top: 13%;
+        right: -55px;
+        width: 90px;
+    }
+
+    .decorMiddleRightCloud {
+        position: absolute;
+        top: 4%;
+        right: 2%;
+        width: 45px;
+    }
+
+    .potSingleCard:nth-child(2) {
+        margin-top: 15px !important;
+    }
+
+    .decorKidBear {
+        display: block !important;
+        position: absolute !important;
+        top: 16% !important;
+        left: -7% !important;
+        width: 28% !important;
+        max-width: initial;
+        z-index: 4;
+    }
+}

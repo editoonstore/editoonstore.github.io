@@ -1,0 +1,1008 @@
+#siteMain.pn-bracelet {
+  --bracelet-background: #f2d5b3;
+  --bracelet-cloud: #faecda;
+  background-color: var(--bracelet-background) !important;
+  transition: background-color 240ms ease;
+}
+
+body.pn-bracelet-page #popUpProduct,
+body.pn-bracelet-page .popUpNutritionTable {
+  display: none !important;
+}
+
+#siteMain.pn-bracelet .cloudSec {
+  background-color: var(--bracelet-cloud) !important;
+}
+
+#siteMain.pn-bracelet .contBannerProductSingle {
+  align-items: flex-start;
+  padding-top: 96px;
+  padding-bottom: 36px;
+}
+
+#siteMain.pn-bracelet .contTitlesBannerProductSingle {
+  margin: 0;
+  padding: 0 !important;
+}
+
+#siteMain.pn-bracelet .detailProductGalCont {
+  width: clamp(0px, 90%, 620px);
+}
+
+#siteMain.pn-bracelet .pn-bracelet-variants + .wave-line {
+  display: none;
+}
+
+#siteMain.pn-bracelet .pn-product-category {
+  margin: 0 0 6px;
+  color: #96616b;
+  font-family: Mostardesign-FilsonSoft-Bold, sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+#siteMain.pn-bracelet .pn-product-title-wrap {
+  margin: 0 0 12px;
+  font-size: initial;
+}
+
+#siteMain.pn-bracelet .pn-product-title {
+  margin: 0;
+  color: #aa5454;
+  font-family: Mostardesign-FilsonSoft-Bold, sans-serif;
+  font-size: clamp(28px, 3vw, 38px);
+  line-height: 1.1;
+}
+
+#siteMain.pn-bracelet .priceSingleBannerProductSingle {
+  margin: 0 0 12px;
+  line-height: 1.2;
+}
+
+#siteMain.pn-bracelet .priceInner {
+  font-size: clamp(30px, 3vw, 38px);
+  line-height: 1;
+}
+
+#siteMain.pn-bracelet .textInnerPrice {
+  font-size: 15px;
+}
+
+#siteMain.pn-bracelet .descriptionPorductText {
+  max-width: 48ch;
+  margin: 0 0 8px;
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+#siteMain.pn-bracelet .pn-bracelet-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+#siteMain.pn-bracelet .pn-bracelet-action {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 8px 12px;
+  border: 1.5px solid rgba(33, 20, 95, 0.18);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.78);
+  color: #21145f;
+  font-family: Mostardesign-FilsonSoft-Bold, sans-serif;
+  font-size: 13px;
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 120ms ease, background-color 120ms ease;
+}
+
+#siteMain.pn-bracelet .pn-bracelet-action:active {
+  transform: scale(0.96);
+}
+
+#siteMain.pn-bracelet .pn-bracelet-action:focus-visible {
+  outline: 3px solid #d9576d;
+  outline-offset: 3px;
+}
+
+#siteMain.pn-bracelet .pn-bracelet-action svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#siteMain.pn-bracelet .pn-bracelet-favorite[aria-pressed="true"] {
+  border-color: #d9576d;
+  background: #d9576d;
+  color: #fff;
+}
+
+#siteMain.pn-bracelet .pn-bracelet-favorite[aria-pressed="true"] svg {
+  fill: currentColor;
+}
+
+#siteMain.pn-bracelet .pn-bracelet-action-status {
+  display: block;
+  min-height: 18px;
+  margin-top: 4px;
+  color: #21145f;
+  font-size: 12px;
+}
+
+#siteMain.pn-bracelet .contInfoAdiBannerProductSingle.pn-bracelet-info {
+  --colorDropProducts: var(--bracelet-cloud) !important;
+  background-color: var(--bracelet-cloud);
+  box-sizing: border-box;
+  margin-top: 18px;
+  padding: 18px 22px;
+  border-radius: 35px;
+}
+
+#siteMain.pn-bracelet .pn-bracelet-info .wave-line {
+  display: none;
+}
+
+#siteMain.pn-bracelet .pn-bracelet-info .titleBannerProductSingle {
+  display: block;
+  margin: 0 0 10px;
+  padding: 0 0 12px;
+  border-bottom: 1px solid rgba(33, 20, 95, 0.2);
+  line-height: 1.2;
+}
+
+#siteMain.pn-bracelet .pn-bracelet-info .nameItemInfoBannerProductSingle {
+  height: auto;
+  min-height: 50px;
+  padding: 12px 8px;
+  box-sizing: border-box;
+}
+
+#siteMain.pn-bracelet .pn-bracelet-info .contInnerDescItemBannerProductSingle {
+  padding: 8px 10px 18px;
+  line-height: 1.6;
+}
+
+#siteMain.pn-bracelet .pn-bracelet-info .contInnerDescBannerProductSingle p,
+#siteMain.pn-bracelet .pn-bracelet-info .contInnerDescItemBannerProductSingle p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+#siteMain.pn-bracelet .pn-bracelet-variants {
+  padding: 6px 0 10px;
+}
+
+#siteMain.pn-bracelet .pn-bracelet-variants .optionsContainer {
+  overflow: visible;
+}
+
+#siteMain.pn-bracelet .pn-bracelet-current-color {
+  margin: 0 0 12px;
+  font-size: 15px;
+  text-align: left;
+}
+
+#siteMain.pn-bracelet .pn-bracelet-color-options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 5px 8px;
+}
+
+#siteMain.pn-bracelet .pn-bracelet-color-option {
+  display: inline-flex;
+  width: 58px;
+  aspect-ratio: 1;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 2px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: var(--swatch-background, #fff);
+  box-shadow: 0 3px 0 rgba(217, 87, 109, 0.55), 0 2px 8px rgba(33, 20, 95, 0.16);
+  cursor: pointer;
+  transition: border-color 160ms ease, transform 160ms ease, box-shadow 160ms ease;
+}
+
+#siteMain.pn-bracelet .pn-bracelet-color-option:hover {
+  transform: translateY(-2px);
+}
+
+#siteMain.pn-bracelet .pn-bracelet-color-option:active {
+  transform: translateY(2px) scale(0.94);
+  box-shadow: 0 1px 0 #d9576d;
+}
+
+#siteMain.pn-bracelet .pn-bracelet-color-option[aria-pressed="true"] {
+  border-color: #fff;
+  box-shadow: 0 0 0 2px #fff, 0 0 0 5px #ff899b, 0 4px 0 #d9576d;
+}
+
+#siteMain.pn-bracelet .pn-bracelet-color-option:focus-visible {
+  outline: 3px solid #d9576d;
+  outline-offset: 4px;
+}
+
+#siteMain.pn-bracelet .pn-bracelet-color-option img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+#siteMain.pn-bracelet .amountProduct,
+body.pn-bracelet-page .pbfp-plus-cont {
+  box-sizing: border-box;
+  width: auto !important;
+  min-height: 56px;
+  height: auto !important;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 0;
+  padding: 8px 14px;
+  border: 2px solid #fff;
+  border-radius: 999px;
+  background: #ff899b !important;
+  box-shadow: 0 4px 0 #d9576d, 0 0 0 2px rgba(255, 255, 255, 0.9);
+  color: #fff;
+}
+
+#siteMain.pn-bracelet .amountProduct .qttyClass,
+body.pn-bracelet-page .pbfp-plus-cont .qttyClass {
+  margin: 0 4px;
+  color: #fff;
+}
+
+#siteMain.pn-bracelet .amounControl {
+  display: inline-flex;
+  flex: 0 0 24px;
+  width: 24px;
+  height: 32px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background-color: transparent !important;
+  box-shadow: none;
+  color: #fff;
+  cursor: pointer;
+  mask-image: none;
+  -webkit-mask-image: none;
+  transition: transform 120ms ease, opacity 120ms ease, filter 120ms ease;
+}
+
+#siteMain.pn-bracelet .amounControl::before,
+body.pn-bracelet-page .pbfp-plus-cont .amounControl::before {
+  font-family: Mostardesign-FilsonSoft-Bold, sans-serif;
+  font-size: 20px;
+  line-height: 1;
+}
+
+#siteMain.pn-bracelet .amounControl.subtract::before,
+body.pn-bracelet-page .pbfp-plus-cont .amounControl.subtract::before {
+  content: "\2212";
+}
+
+#siteMain.pn-bracelet .amounControl.plus::before,
+body.pn-bracelet-page .pbfp-plus-cont .amounControl.plus::before {
+  content: "+";
+}
+
+#siteMain.pn-bracelet .amounControl:active {
+  transform: scale(0.82);
+  opacity: 0.7;
+}
+
+body.pn-bracelet-page .pbfp-plus-cont .amounControl {
+  flex: 0 0 24px;
+  width: 24px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background-color: transparent !important;
+  box-shadow: none;
+  color: #fff;
+  mask-image: none;
+  -webkit-mask-image: none;
+  transition: transform 120ms ease, opacity 120ms ease;
+}
+
+body.pn-bracelet-page .pbfp-plus-cont .amounControl:active {
+  transform: scale(0.82);
+  opacity: 0.7;
+}
+
+#siteMain.pn-bracelet .btnDetailProduct,
+body.pn-bracelet-page .pbfp-addToCart {
+  box-sizing: border-box;
+  min-height: 56px;
+  padding: 12px 28px;
+  border: 2px solid #fff !important;
+  border-radius: 999px !important;
+  background: #ff899b !important;
+  color: #fff !important;
+  font-family: Mostardesign-FilsonSoft-Bold, sans-serif;
+  font-size: clamp(16px, 2vw, 20px);
+  white-space: nowrap;
+  box-shadow: 0 4px 0 #d9576d, 0 0 0 2px rgba(255, 255, 255, 0.9) !important;
+  transition: transform 140ms ease, filter 140ms ease, box-shadow 140ms ease;
+}
+
+body.pn-bracelet-page .pn-product-stock-status {
+  box-sizing: border-box;
+  display: inline-flex;
+  max-width: 100%;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0 0;
+  padding: 6px 13px;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 2px 0 #e2bdad;
+  color: #854c50;
+  font-size: 13px;
+  line-height: 1.2;
+  white-space: normal;
+}
+
+body.pn-bracelet-page .pn-product-stock-status::before {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 8px;
+  border-radius: 50%;
+  background: #58a77b;
+  content: "";
+}
+
+body.pn-bracelet-page .pn-product-stock-status.is-out-of-stock {
+  background: #fff5f5;
+  box-shadow: 0 2px 0 #db9fa8;
+  color: #982f3f;
+}
+
+body.pn-bracelet-page .pn-product-stock-status.is-out-of-stock::before {
+  background: #d9576d;
+}
+
+body.pn-bracelet-page .pn-product-stock-status.is-stock-unconfirmed {
+  background: #f8f5f0;
+  box-shadow: 0 2px 0 #d9d0c3;
+  color: #5a5264;
+}
+
+body.pn-bracelet-page .pn-product-stock-status.is-stock-unconfirmed::before {
+  background: #a9a2a0;
+}
+
+#siteMain.pn-bracelet .btnDetailProduct:hover,
+body.pn-bracelet-page .pbfp-addToCart:hover {
+  filter: brightness(0.97);
+}
+
+#siteMain.pn-bracelet .btnDetailProduct:active,
+body.pn-bracelet-page .pbfp-addToCart:active {
+  transform: translateY(3px) scale(0.99);
+  filter: brightness(0.92);
+  box-shadow: 0 1px 0 #d9576d, 0 0 0 2px rgba(255, 255, 255, 0.9) !important;
+}
+
+#siteMain.pn-bracelet .btnDetailProduct:focus-visible,
+body.pn-bracelet-page .pbfp-addToCart:focus-visible {
+  outline: 3px solid #854c50;
+  outline-offset: 4px;
+}
+
+#siteMain.pn-bracelet .btnDetailProduct:disabled,
+body.pn-bracelet-page .pbfp-addToCart:disabled {
+  cursor: not-allowed;
+  filter: grayscale(0.4);
+}
+
+#siteMain.pn-bracelet .amounControl:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+#siteMain.pn-bracelet .detailSlickImgCont img {
+  transition: opacity 160ms ease;
+}
+
+#pn-bracelet-recommendations .sectionBgColor {
+  padding-bottom: 30px;
+  background-color: #faecda !important;
+}
+
+#pn-bracelet-recommendations .contTitleSliderRelatedProd {
+  padding-top: 52px;
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd {
+  --slickDetailProductColor: #faecda;
+  --slickDetailDotsBgColor: #d7a773;
+}
+
+#pn-bracelet-recommendations .productBox {
+  box-sizing: border-box;
+}
+
+#pn-bracelet-recommendations .productName1Card {
+  display: -webkit-box;
+  min-height: 2.2em;
+  margin: clamp(16px, 1.7vw, 32px) auto 0;
+  overflow: hidden;
+  font-size: clamp(10px, 1.6vw, 25px);
+  line-height: 1.15;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+#pn-bracelet-recommendations .banner {
+  width: 80%;
+  border-radius: 999px;
+}
+
+#pn-bracelet-recommendations .banner p {
+  margin: 0 auto;
+  color: #fff !important;
+  font-size: clamp(9px, 1.3vw, 20px);
+}
+
+#pn-bracelet-recommendations .contAddProductPage {
+  box-sizing: border-box;
+  padding: 0 15px 12px;
+}
+
+#pn-bracelet-recommendations .contAddProductPage .btn {
+  display: flex !important;
+  width: fit-content;
+  max-width: 100%;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  box-sizing: border-box;
+  min-height: 44px;
+  padding: 8px 20px;
+  border: 2px solid #fff !important;
+  background: #ff899b !important;
+  color: #854c50 !important;
+  font-family: Mostardesign-FilsonSoft-Bold, sans-serif;
+  border-radius: 999px;
+  box-shadow: 0 4px 0 #d9576d, 0 0 0 2px rgba(255, 255, 255, 0.9);
+  transition: transform 140ms ease, filter 140ms ease, box-shadow 140ms ease;
+  white-space: nowrap;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+}
+
+#pn-bracelet-recommendations .contAddProductPage .btn:hover {
+  filter: brightness(0.97);
+}
+
+#pn-bracelet-recommendations .contAddProductPage .btn:active {
+  transform: translateY(3px) scale(0.99);
+  box-shadow: 0 1px 0 #d9576d, 0 0 0 2px rgba(255, 255, 255, 0.9);
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd .productBox.pn-bracelet-suggested {
+  display: flex !important;
+  position: relative;
+  min-width: 0;
+  height: auto !important;
+  flex-direction: column;
+  padding: 8px !important;
+  border: 2px solid rgba(255, 255, 255, 0.95) !important;
+  border-radius: 32px;
+  background: #f6d5d7 !important;
+  box-shadow: 0 8px 18px rgba(133, 76, 80, 0.12);
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd .slick-slide {
+  box-sizing: border-box;
+  padding: 0 12px;
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd .catHomeCards {
+  display: flex;
+  height: auto !important;
+  flex: 1 1 auto;
+  margin: 0;
+  padding: 0;
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd .catHomeCardsBgCont {
+  position: relative;
+  display: flex !important;
+  width: 100%;
+  height: auto !important;
+  min-height: 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  overflow: hidden;
+  padding: 16px 14px 14px !important;
+  border: 2px solid rgba(255, 255, 255, 0.92);
+  border-radius: 24px;
+  background: linear-gradient(
+    145deg,
+    #faead9 0%,
+    var(--pn-recommendation-background, #f2d5b3) 100%
+  ) !important;
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd .catHomeCardsBgCont > .bgCardProductItemColor:not(a) {
+  display: none !important;
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd .bgImgCardProductItemBox {
+  display: none !important;
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd .catHomeCardsBgCont > a.bgCardProductItemColor {
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  width: 100%;
+  height: 100% !important;
+  border-radius: inherit;
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd .contImageProductMundial {
+  position: relative;
+  z-index: 2;
+  order: 0;
+  box-sizing: border-box;
+  width: 92% !important;
+  height: auto !important;
+  aspect-ratio: 1.75 / 1;
+  flex: 0 0 auto;
+  overflow: visible;
+  margin: 0;
+  padding: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd .imgProductItemBoxInner {
+  position: absolute;
+  inset: 8px;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  background-size: contain !important;
+  filter: drop-shadow(0 6px 6px rgba(57, 42, 63, 0.16));
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd .productName1Card {
+  display: flex;
+  position: relative;
+  z-index: 4;
+  width: 100%;
+  min-height: 2.4em;
+  align-items: center;
+  justify-content: center;
+  order: 1;
+  margin: 0;
+  padding: 0 6px;
+  color: #854c50;
+  font-size: clamp(15px, 1.2vw, 19px);
+  line-height: 1.15;
+  text-align: center;
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd .banner {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  width: min(88%, 330px);
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  order: 3;
+  margin: 4px 0 2px;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.38) !important;
+  box-shadow: none;
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd .banner p {
+  margin: 0;
+  color: #854c50 !important;
+  font-size: clamp(14px, 1.1vw, 17px);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd .pn-recommendation-price {
+  position: relative;
+  z-index: 4;
+  order: 2;
+  margin: 0 !important;
+  text-align: center;
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd .pn-recommendation-price .contPrices {
+  margin: 0;
+  color: #854c50;
+  font-family: Mostardesign-FilsonSoft-Regular, sans-serif;
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd .pn-recommendation-price .priceActProducts {
+  color: #854c50;
+  font-family: Mostardesign-FilsonSoft-Regular, sans-serif;
+  font-size: 19px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd .pn-recommendation-stock {
+  position: absolute;
+  z-index: 6;
+  top: 16px;
+  right: 16px;
+  max-width: calc(100% - 24px);
+  padding: 6px 9px;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 999px;
+  background: #fff;
+  color: #21145f;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd .contAddProductPage {
+  position: relative;
+  z-index: 25;
+  display: flex;
+  flex: 0 0 auto;
+  justify-content: center;
+  width: 100%;
+  margin: 12px auto 4px;
+  padding: 0 6px 4px;
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd .contAddProductPage .btn {
+  display: flex !important;
+  width: min(92%, 260px);
+  min-width: min(100%, 180px);
+  min-height: 58px;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  border: 2px solid #fff !important;
+  border-radius: 999px;
+  background: #ff899b !important;
+  box-shadow: 0 5px 0 #d9576d, 0 8px 14px rgba(133, 76, 80, 0.16);
+  color: #fff !important;
+  font-size: 17px;
+  text-decoration: none;
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd .contAddProductPage .btn:hover {
+  filter: brightness(0.97);
+  box-shadow: 0 6px 0 #d9576d, 0 9px 16px rgba(133, 76, 80, 0.18);
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd .contAddProductPage .btn:active {
+  transform: translateY(3px) scale(0.99);
+  box-shadow: 0 1px 0 #d9576d, 0 2px 4px rgba(133, 76, 80, 0.14);
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd button.slick-arrow {
+  top: calc(50% - 34px);
+  width: 32px;
+  height: 32px;
+  margin-top: -16px;
+  border: 1px solid #c3c3c3;
+  border-radius: 50%;
+  background-color: #fff;
+  background-size: 68%;
+  box-shadow: 0 3px 0 #b8b8b8;
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd button.slick-arrow.slick-prev {
+  right: auto;
+  left: -16px;
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd button.slick-arrow.slick-next {
+  right: -16px;
+  left: auto;
+}
+
+#pn-bracelet-recommendations .slickSliderRelatedProd button.slick-arrow:active {
+  filter: brightness(0.97);
+  box-shadow: 0 1px 0 #999;
+}
+
+@media (max-width: 520px) {
+  #pn-bracelet-recommendations .slickSliderRelatedProd .slick-slide {
+    padding: 0 4px;
+  }
+
+  #pn-bracelet-recommendations .slickSliderRelatedProd .productBox.pn-bracelet-suggested {
+    padding: 4px !important;
+    border-radius: 24px;
+  }
+
+  #pn-bracelet-recommendations .slickSliderRelatedProd .catHomeCardsBgCont {
+    min-height: 0;
+    gap: 6px;
+    padding: 10px 8px !important;
+    border-radius: 19px;
+  }
+
+  #pn-bracelet-recommendations .slickSliderRelatedProd .contImageProductMundial {
+    width: 92% !important;
+    aspect-ratio: 1.45 / 1;
+    padding: 5px;
+    border-radius: 15px;
+  }
+
+  #pn-bracelet-recommendations .slickSliderRelatedProd .imgProductItemBoxInner {
+    inset: 5px;
+  }
+
+  #pn-bracelet-recommendations .slickSliderRelatedProd .productName1Card {
+    min-height: 2.4em;
+    padding: 0 2px;
+    font-size: 12px;
+  }
+
+  #pn-bracelet-recommendations .slickSliderRelatedProd .pn-recommendation-price .contPrices,
+  #pn-bracelet-recommendations .slickSliderRelatedProd .pn-recommendation-price .priceActProducts {
+    font-size: 14px;
+  }
+
+  #pn-bracelet-recommendations .slickSliderRelatedProd .banner {
+    width: 96%;
+    min-height: 32px;
+    margin: 2px 0;
+    padding: 5px 6px;
+  }
+
+  #pn-bracelet-recommendations .slickSliderRelatedProd .banner p {
+    font-size: 11px;
+  }
+
+  #pn-bracelet-recommendations .slickSliderRelatedProd .pn-recommendation-stock {
+    top: 6px;
+    right: 6px;
+    max-width: calc(100% - 12px);
+    padding: 4px 6px;
+    font-size: 8px;
+  }
+
+  #pn-bracelet-recommendations .slickSliderRelatedProd .contAddProductPage {
+    margin: 8px auto 2px;
+    padding: 0 2px 3px;
+  }
+
+  #pn-bracelet-recommendations .slickSliderRelatedProd .contAddProductPage .btn {
+    width: 100%;
+    min-width: 0;
+    min-height: 40px;
+    padding: 6px 4px;
+    font-size: 12px;
+  }
+
+  #pn-bracelet-recommendations .slickSliderRelatedProd button.slick-arrow {
+    width: 24px;
+    height: 24px;
+    margin-top: -12px;
+  }
+
+  #pn-bracelet-recommendations .slickSliderRelatedProd button.slick-arrow.slick-prev {
+    left: 0;
+  }
+
+  #pn-bracelet-recommendations .slickSliderRelatedProd button.slick-arrow.slick-next {
+    right: 0;
+  }
+
+  #siteMain.pn-bracelet .contInfoAdiBannerProductSingle.pn-bracelet-info {
+    padding: 14px 16px;
+    border-radius: 14px;
+  }
+
+  #siteMain.pn-bracelet .pn-bracelet-info .nameItemInfoBannerProductSingle {
+    padding: 12px 6px;
+  }
+
+  #siteMain.pn-bracelet .pn-bracelet-info .contInnerDescItemBannerProductSingle {
+    padding: 6px 6px 14px;
+  }
+
+  #siteMain.pn-bracelet .pn-bracelet-color-options {
+    gap: 6px;
+  }
+
+  #siteMain.pn-bracelet .pn-bracelet-color-option {
+    width: 42px;
+  }
+}
+
+@media (min-width: 521px) and (max-width: 768px) {
+  #pn-bracelet-recommendations .slickSliderRelatedProd .productName1Card {
+    font-size: 16px;
+  }
+
+  #pn-bracelet-recommendations .slickSliderRelatedProd .banner p {
+    font-size: 14px;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 768px) {
+  #siteMain.pn-bracelet .contBannerProductSingle {
+    padding-top: 36px;
+    padding-bottom: 24px;
+  }
+
+  #siteMain.pn-bracelet .finishProduct.singleProduct {
+    gap: 16px;
+  }
+
+  #siteMain.pn-bracelet .contDescBannerProductSingle {
+    margin-top: 20px;
+  }
+
+  #siteMain.pn-bracelet .pn-product-title {
+    font-size: clamp(26px, 7vw, 32px);
+  }
+
+  #siteMain.pn-bracelet .pn-product-title-wrap {
+    margin-bottom: 8px;
+  }
+
+  #siteMain.pn-bracelet .priceSingleBannerProductSingle {
+    margin-bottom: 8px;
+  }
+
+  #siteMain.pn-bracelet .priceInner {
+    font-size: clamp(26px, 7vw, 32px);
+  }
+
+  #siteMain.pn-bracelet .descriptionPorductText {
+    margin-bottom: 4px;
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #siteMain.pn-bracelet,
+  #siteMain.pn-bracelet .pn-bracelet-color-option,
+  #siteMain.pn-bracelet .amounControl,
+  #siteMain.pn-bracelet .detailSlickImgCont img,
+  #siteMain.pn-bracelet .btnDetailProduct,
+  body.pn-bracelet-page .pbfp-addToCart,
+  body.pn-bracelet-page .pbfp-plus-cont .amounControl,
+  #pn-bracelet-recommendations .contAddProductPage .btn {
+    transition: none;
+  }
+}
+
+#siteMain.pn-bracelet .finishProduct.singleProduct .btnDetailProduct {
+  flex: 0 1 360px;
+  width: min(100%, 360px);
+  min-width: 210px;
+  max-width: 360px;
+  min-height: 50px;
+  padding: 9px 22px;
+  font-size: 18px;
+  box-shadow: 0 3px 0 #d9576d, 0 0 0 2px rgba(255, 255, 255, 0.9) !important;
+}
+
+#siteMain.pn-bracelet .finishProduct.singleProduct .amountProduct {
+  min-height: 50px;
+  gap: 8px;
+  padding: 6px 10px;
+  box-shadow: 0 3px 0 #d9576d, 0 0 0 2px rgba(255, 255, 255, 0.9);
+  transition: transform 120ms ease, box-shadow 120ms ease, filter 120ms ease;
+}
+
+#siteMain.pn-bracelet .finishProduct.singleProduct .amountText {
+  min-width: 18px;
+  margin: 0 2px;
+  font-size: 20px;
+}
+
+#siteMain.pn-bracelet .finishProduct.singleProduct .btnDetailProduct:active {
+  transform: translateY(3px) scale(0.98);
+  filter: brightness(0.94);
+  box-shadow: 0 1px 0 #d9576d, 0 0 0 2px rgba(255, 255, 255, 0.9) !important;
+}
+
+#siteMain.pn-bracelet .finishProduct.singleProduct .amounControl:active {
+  transform: none;
+  filter: none;
+  opacity: 1;
+}
+
+#siteMain.pn-bracelet .finishProduct.singleProduct .amountProduct:has(.amounControl:active) {
+  transform: translateY(3px) scale(0.98);
+  filter: brightness(0.94);
+  box-shadow: 0 1px 0 #d9576d, 0 0 0 2px rgba(255, 255, 255, 0.9);
+}
+
+#siteMain.pn-bracelet .contAditionalBannerProductSingle .additionalFeatures {
+  display: flex !important;
+  justify-content: flex-start !important;
+  align-items: center;
+  gap: 20px;
+  margin-left: 0;
+  padding-left: 0;
+}
+
+#siteMain.pn-bracelet .contAditionalBannerProductSingle .featureAdd {
+  justify-content: flex-start;
+}
+
+#siteMain.pn-bracelet .contAditionalBannerProductSingle .tooltip {
+  border: 1px solid rgba(33, 20, 95, 0.1);
+  background-color: #fff;
+  box-shadow: 0 6px 18px rgba(33, 20, 95, 0.14);
+}
+
+#siteMain.pn-bracelet .contAditionalBannerProductSingle .tooltip::before {
+  background-color: #fff;
+}
+
+@media (max-width: 768px) {
+  #siteMain.pn-bracelet .finishProduct.singleProduct {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+  }
+
+  #siteMain.pn-bracelet .finishProduct.singleProduct .amountProduct {
+    flex: 0 0 132px;
+    width: 132px !important;
+    min-height: 48px;
+    margin: 0;
+    align-self: center;
+  }
+
+  #siteMain.pn-bracelet .finishProduct.singleProduct .btnDetailProduct {
+    flex: 0 1 220px;
+    width: min(100%, 220px);
+    min-width: 0;
+    max-width: 220px;
+    margin: 0;
+    align-self: center;
+  }
+
+}

@@ -1,0 +1,504 @@
+
+.contInnerDescItemBannerProductSingle strong,
+.descriptionPorductText strong,
+.descriptionSingleBannerProductSingle strong {
+    font-family: "Mostardesign-FilsonSoft-Bold", Helvetica, Arial, "sans-serif";
+    
+}
+
+.groupFAQs img {
+    max-height: 500px;
+    margin: auto;
+}
+.groupFAQs.dib {
+    width: 100%;
+}
+
+.innerContainerContact {
+    background-image: none;
+    padding: 0;
+}
+
+
+.tablamercadoimg {
+    width: 100%;
+}
+
+.modern-tooltip {
+    cursor: help;
+    color: #2a1d65;
+    border-bottom: 1px dotted #666;
+}
+
+.global-modern-tooltip {
+    position: absolute;
+    z-index: 999999;
+    background-color: #2a1d65;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.4;
+    padding: 0;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    width: max-content;
+    max-width: 250px;
+    text-align: center;
+    height: 0;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.15s ease-in-out;
+}
+
+.global-modern-tooltip.visible {
+    opacity: 1;
+    height: auto;
+    visibility: visible;
+    padding: 10px 14px;
+}
+
+/*Fuanca 260618*/
+
+.containerCatHome p.productName {
+    padding: 0 10px;
+}
+
+.itemInnerMenuRight {
+    width: 70px;
+}
+
+.itemNewMenuRight.search.active {
+    background-image: url(../icons/newmenu/Group4473.png);
+}
+
+.contInnerImageItemItemProdCatNewMenu {
+    margin-top: 0;
+}
+
+a.contItemProdCatNewMenu {
+    background: none;
+}
+
+.imgProdCatNewMenu {
+    margin-top: 0;
+    float: left;
+    width: 100%;
+}
+
+.tooltipadd {
+    left: -50px;
+}
+
+.product {
+    transition: all 0.3s ease-in-out;
+}
+.productBox:hover .imgProductItemBox {
+    transform: none;
+}
+
+.imgAddProductPage {
+    background: none;
+}
+.textAddProductPage {
+    height: 30px;
+    opacity: 1;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    color: white;
+    line-height: normal;
+}
+
+.contImgBannerProductSingle:has(.fullscreenIframe) {
+    position: relative;
+    z-index: auto;
+}
+
+#newSign {
+    position: absolute;
+    left: 50%;
+    bottom: -15px;
+    width: 220px;
+    transform: translate(-50%, 100%);
+}
+
+#newSignInner::after {
+    border-bottom: 15px solid #2a1d65;
+    border-top: none;
+    top: -14px;
+}
+
+.productScreenCloud-1 {
+    top: 15%;
+    left: -3%;
+}
+.productScreenCloud-2 {
+    top: 40%;
+    left: 5%;
+}
+.productScreenCloud-3 {
+    bottom: auto;
+    left: -3%;
+    top: 70%;
+}
+.productScreenCloud-4 {
+    bottom: auto;
+    left: 42%;
+    top: 30%;
+}
+.productScreenCloud-5 {
+    top: 40%;
+    right: -1%;
+}
+.productScreenCloud-6 {
+    top: 20%;
+    right: -5%;
+}
+.productScreenCloud-7 {
+    bottom: 20%;
+    right: -4%;
+}
+.productScreenCloud-8 {
+    bottom: 9%;
+    right: 45%;
+}
+
+
+.contAditionalBannerProductSingle {
+    float: left;
+    width: 100%;
+}
+.contInfoAdiBannerProductSingle {
+    float: left;
+    width: 100%;
+}
+
+.contInfoAdiBannerProductSingle .wave-line{
+    float: none;
+}
+
+.contInfoAdiBannerProductSingle .titleBannerProductSingle {
+    float: none;
+    display: block;
+    margin: 21px 0;
+}
+
+.titleBannerProductSingle.info{
+    display: none;
+}
+
+.titleBannerProductSingle.info:has(+ .contItemInfoBannerProductSingle){
+    display: block;
+}
+
+
+.itemIngredientsPopUp:hover .tooltipItemPopUp {
+    visibility: visible;
+    opacity: 1;
+    left: 0;
+    height: auto !important;
+    top: 20px;
+    max-width: 100%;
+    width: auto;
+    padding: 0;
+    display: contents;
+}
+
+.titleFlavorBannerProductSingle {
+    display: block;
+    width: 100%;
+}
+
+.contAditionalBannerProductSingle {
+    position: relative;
+}
+
+.contAditionalBannerProductSingle:hover{
+    z-index: 200;
+}
+
+
+/* ----------------------------------------------- Banner NK */
+
+.editoonWcBannerContainer{
+    width: 100%;
+    position: relative;
+    /* height: 90dvh; */
+    /* max-height: 1100px; */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.editoonWcBannerContainer .fillbg{
+    height: calc(60px + 50vh);
+    position: relative;
+    width: 100%;
+    z-index: -2;
+}
+
+
+
+/* .wCBannerFloor::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    background-image: url(../icons/copamundo/bgBottomHero_2.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    transform: translateY(-100%);
+} */
+
+
+
+.imageWafleStadium{
+    position: absolute;
+    width: 36%;
+    max-width: 800px;
+    aspect-ratio: 9.4 / 9;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    right: 0;
+    z-index: 1;
+    top: 0;
+    transform: translate(20% , -80%);
+    pointer-events: none;
+}
+
+.imageRightFans{
+    position: absolute;
+    width: 30%;
+    aspect-ratio: 9.4 / 9;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    right: 9%;
+    top: 39%;
+    z-index: 2;
+    transform: translateY(-50%);
+}
+
+.imageRightTree{
+    position: absolute;
+    width: 10%;
+    /* height: 98px; */
+    aspect-ratio: 9 / 20;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    right: 0;
+    z-index: 1;
+    top: 0;
+    transform: translate(35%, -70%);
+}
+
+.imageLeftFans{
+    position: absolute;
+    width: 32%;
+    aspect-ratio: 9.4 / 9;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    left: 8%;
+    top: 0;
+    z-index: 3;
+}
+
+.imageEditoonWorldCup{
+    position: absolute;
+    width: 15%;
+    aspect-ratio: 9 / 16.6;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    left: 26%;
+    top: 0;
+    transform: translate(0, -84%);
+}
+
+.imageLeftTVFans{
+    position: absolute;
+    width: 21%;
+    aspect-ratio: 9.4 / 9;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    top: 0;
+    left: 0;
+    transform: translate(0% , -50%);
+    z-index: 2;
+}
+
+.imageMobileWaffleFan{
+    display: none;
+    width: 30%;
+    position: absolute;
+    aspect-ratio: 1 / 1;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    bottom: 0%;
+    right: 36%;
+    transform: translate(50%, 0px);
+}
+
+.imageMobilePlayingKids{
+    display: none;
+    width: 43%;
+    position: absolute;
+    aspect-ratio: 16 / 9;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    bottom: 49%;
+    right: 0;
+    transform: translate(0, 0px);
+}
+
+.imageMobileWaffleChild{
+    display: none;
+    width: 35%;
+    position: absolute;
+    aspect-ratio: 1 / 1;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    top: 0;
+    right: 20%;
+    transform: translate(50%, -78%);
+}
+
+.imageMobilefanEditoon{
+    display: none;
+    width: 23%;
+    position: absolute;
+    aspect-ratio: 1 / 1;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    top: 110px;
+    left: 7%;
+    transform: translate(0, -50%);
+}
+
+@media only screen and (max-width: 1024px){
+
+    /* Home Slick block */
+
+    .newProductText{
+        font-size: 15px;
+    }
+
+    /*--------------------------------------------------------*/
+
+}
+
+@media only screen and (max-width: 768px) {
+
+
+    .contDescBannerProductSingle {
+        width: 90%;
+        margin: auto;
+    }
+
+    #newSign{
+        left: 0;
+        transform: translate(0 , 100%);
+    }
+
+    #newSignInner::after{
+        left: 0;
+        transform: translateX(100%);
+    }
+
+    /* ----------------------------------------------- Banner NK */
+
+    .contTitlesBannerProductSingle {
+        margin-top: 0;
+    }
+
+
+
+    .editoonWcBannerContainer{
+        max-height: none;
+    }
+
+    .editoonWcBannerContainer .fillbg{
+        min-height: 550px;
+        flex: 1;
+    }
+
+    .wCBannerFloor{
+        max-height: none;
+        min-height: 430px;
+        height: 50%;
+        flex: 1;
+    }
+
+    .imageLeftFans , .imageEditoonWorldCup , .imageRightFans , .imageWafleStadium{
+        display: none;
+    }
+
+    .imageLeftTVFans{
+        bottom: 0;
+        top: auto;
+        width: 43%;
+        transform: translate(-23%, 0);
+    }
+
+    .imageRightTree{
+        right: auto;
+        left: 0;
+        transform: translate(-41%, -78%);
+        width: 36%;
+    }
+
+    .imageMobileWaffleFan , .imageMobilePlayingKids , .imageMobileWaffleChild , .imageMobilefanEditoon{
+        display: block;
+        pointer-events: none;
+    }
+
+    /*--------------------------------------------------------*/
+}
+
+@media only screen and (max-width: 512px) {
+
+    .contOptionsItemFlavor{
+        justify-content: center;
+    }
+
+    #newSign{
+        left: 50%;
+        transform: translate(-50%, 100%);
+    }
+
+    #newSignInner::after{
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+
+    /*--------------------------------------------------------*/
+
+
+
+    /*--------------------------------------------------------*/
+
+}
+
+@media only screen and (max-width: 420px) {
+    
+
+    .wCBannerFloor{
+        min-height: 312px;
+    }
+
+    .editoonWcBannerContainer .fillbg{
+        min-height: 460px;
+    }
+}
