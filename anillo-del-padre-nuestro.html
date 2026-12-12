@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="es-CO" data-location="CO">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anillo del padre nuestro | Editoon</title>
+  <meta name="description" content="Anillo del padre nuestro con cruz, disponible en acabados plateado y dorado.">
+  <meta property="og:type" content="product">
+  <meta property="og:title" content="Anillo del padre nuestro | Editoon">
+  <meta property="og:description" content="Anillo del padre nuestro con cruz, en acabado plateado o dorado.">
+  <meta property="og:image" content="assets/2026/11/0002-1.webp">
+  <meta property="og:url" content="anillo-del-padre-nuestro.html">
+  <meta property="og:site_name" content="Editoon">
+  <meta name="twitter:title" content="Anillo del padre nuestro | Editoon">
+  <meta name="twitter:description" content="Anillo del padre nuestro con cruz, en acabado plateado o dorado.">
+  <meta name="twitter:image" content="assets/2026/11/0002-1.webp">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="favicon/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="favicon/android-icon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-icon-180x180.png">
+  <link rel="manifest" href="favicon/manifest.json">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/carousel.css">
+  <link rel="stylesheet" href="css/store.css">
+  <link rel="stylesheet" href="css/world.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/pulsera.css">
+  <style>
+    :root {
+      --headerBgColor: #cfd2da;
+      --headerBannerColor: #eceef2;
+      --headerBarcolor: #eceef2;
+      --headerButtonHoverColor: #cfd2da;
+      --slickDetailProductColor: #aeb3c0;
+      --slickDetailDotsBgColor: #aeb3c0;
+    }
+
+    .pn-ring-action-status {
+      display: block;
+      min-height: 18px;
+      margin-top: 4px;
+      color: #21145f;
+      font-size: 12px;
+    }
+
+    #siteMain.pn-ring .pn-ring-sizes {
+      padding: 6px 0 10px;
+    }
+
+    #siteMain.pn-ring .pn-ring-size-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 5px 5px 8px;
+    }
+
+    #siteMain.pn-ring .pn-ring-size-option {
+      display: inline-flex;
+      width: 48px;
+      height: 48px;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      border: 2px solid #fff;
+      border-radius: 50%;
+      background: var(--bracelet-cloud, #eceef2);
+      box-shadow: 0 3px 0 rgba(217, 87, 109, 0.55), 0 2px 8px rgba(33, 20, 95, 0.16);
+      color: #854c50;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 160ms ease, box-shadow 160ms ease;
+    }
+
+    #siteMain.pn-ring .pn-ring-size-option[aria-pressed="true"] {
+      background: #ff899b;
+      box-shadow: 0 0 0 2px #fff, 0 0 0 5px #ff899b, 0 4px 0 #d9576d;
+      color: #fff;
+    }
+
+    #siteMain.pn-ring .pn-ring-size-option:focus-visible {
+      outline: 3px solid #d9576d;
+      outline-offset: 4px;
+    }
+
+    #siteMain.pn-ring .pn-ring-size-option:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+      filter: grayscale(0.35);
+      box-shadow: 0 2px 0 #b9b3ad;
+    }
+
+    #siteMain.pn-ring .pn-ring-size-status {
+      min-height: 18px;
+      margin: 0;
+      color: #854c50;
+      font-size: 12px;
+      text-align: left;
+    }
+
+    #siteMain.pn-ring .pn-product-stock-status {
+      width: fit-content;
+      max-width: 100%;
+      justify-content: flex-start;
+      text-align: left;
+    }
+  </style>
+</head>
+<body class="zp noUser pn-bracelet-page pn-ring-page" style="background-color: white">
+  <div class="socialFixed">
+    <div class="bg-ct icon-fixed">
+      <a href="https://www.tiktok.com/@editoon.store" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+        <div class="inner-social-icon bg-ct tk"></div>
+      </a>
+    </div>
+    <div class="bg-ct icon-fixed">
+      <a href="https://www.instagram.com/editoon.store/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <div class="inner-social-icon bg-ct ins"></div>
+      </a>
+    </div>
+  </div>
+
+  <div class="contPopUpSearchMobile">
+    <div class="contInnerPopUpSearchMobile">
+      <div class="closePopUpSearchMobile"></div>
+      <div class="contInputSearchMobile">
+        <input type="text" class="searchInput" id="searchInputMobile" placeholder="¿Ya sabes qué quieres?">
+      </div>
+      <div class="outerContResult mobile">
+        <div class="tabsSearch">
+          <div class="afterMaskTabs"></div>
+          <div class="tabSearch bold productTab">Products</div>
+          <div class="tabSearch bold blogTab">Blogs</div>
+        </div>
+        <div class="innerContResultMobile"></div>
+        <div class="innerContResultBlogMobile"></div>
+        <div class="buttonSeeAllCont">
+          <a href="#" class="btn primary bg-complete bold cLight">Ver todos</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EDITOON_SHARED_HEADER {"class":""} -->
+<header id="siteHeader" class="" style="position:sticky;top:0;background-color:#89379c">
+    <!-- <div class="logoPnHeader"></div> -->
+
+    <div class="container containerHeader">
+      <div class="contNewMenuPage" style="background-color:#FFFFFF">
+        <div class="contHorizontalBar">
+          <div class="menu-mob-ico"></div>
+          <a class="horizontalBarLink 1" href="index.html" rel="noopener noreferrer">
+            <div>
+              <p>Inicio</p>
+            </div>
+          </a>
+          <div class="horizontalBarLink cat">
+            <p>Productos</p>
+          </div>
+          <a class="horizontalBarLink" href="guia-pedido.html" rel="noopener noreferrer">
+            <div>
+              <p>Rastrea tu pedido</p>
+            </div>
+          </a>
+        </div>
+        <div class="horizontalBarLink cat cont-menu-btn-mov">
+          <div class="menu-burger"></div>
+          <div class="menu-mob-ico"></div>
+        </div>
+        <div class="contSubMenu">
+          <div class="itemsSubMenuCont">
+            <div class="contNameItemInnerNewMenuPage onlyMobileItem" data-id="itemMenu_0">
+              <a href="index.html" class="nameItemInnerNewMenuPage">Inicio</a>
+
+            </div>	<div class="contNameItemInnerNewMenuPage onlyMobileItem productsNewMenu" id="viewAllMobile">
+              <a href="javascript:void(0)" class="nameItemInnerNewMenuPage">
+                Productos
+              </a>
+              <div class="contIconItemInnerNewMenuPage">
+                <div class="iconItemInnerNewMenuPage"></div>
+              </div>
+            </div>
+            <div class="contenedormamei">
+              <div class="contNameItemInnerNewMenuPage" data-id="itemMenu_2">
+                <a href="productos.html" class="nameItemInnerNewMenuPage">Todos</a>
+              </div>
+              <div class="contNameItemInnerNewMenuPage" data-id="itemMenu_new">
+                <a href="productos.html#nuevos" class="nameItemInnerNewMenuPage">Nuevos</a>
+              </div>
+              <div class="contNameItemInnerNewMenuPage" data-id="itemMenu_anime">
+                <a href="productos.html#anime-cultura-pop" class="nameItemInnerNewMenuPage">Anime y cultura pop</a>
+              </div>
+              <div class="contNameItemInnerNewMenuPage" data-id="itemMenu_fashion">
+                <a href="productos.html#moda-accesorios" class="nameItemInnerNewMenuPage">Moda y accesorios</a>
+              </div>
+              <div class="contNameItemInnerNewMenuPage" data-id="itemMenu_home">
+                <a href="productos.html#hogar-decoracion" class="nameItemInnerNewMenuPage">Hogar y decoración</a>
+              </div>
+              <div class="contNameItemInnerNewMenuPage" data-id="itemMenu_religious">
+                <a href="productos.html#articulos-religiosos" class="nameItemInnerNewMenuPage">Artículos religiosos</a>
+              </div>
+              <div class="contNameItemInnerNewMenuPage" data-id="itemMenu_gifts">
+                <a href="productos.html#regalos-novedades" class="nameItemInnerNewMenuPage">Regalos y novedades</a>
+              </div>
+              <div class="contNameItemInnerNewMenuPage" data-id="itemMenu_gaming">
+                <a href="productos.html#gaming-entretenimiento" class="nameItemInnerNewMenuPage">Gaming y entretenimiento</a>
+              </div>
+              <div class="contNameItemInnerNewMenuPage" data-id="itemMenu_upcoming">
+                <a href="productos.html#proximamente" class="nameItemInnerNewMenuPage">Próximamente</a>
+              </div>
+            </div> 
+            <div class="contBotNewMenu"> <a href="guia-pedido.html" class="contItemBotNewMenu">
+                <div class="iconItemBotNewMenu" style="background-image: url('assets/2026/10/Rastrea.png');"></div>
+                <div class="nameItemBotNewMenu">Rastrea tu pedido</div>
+              </a>		<a href="preguntas-frecuentes.html" class="contItemBotNewMenu">
+                <div class="iconItemBotNewMenu" style="background-image: url('assets/2026/10/Preguntas-F.png');"></div>
+                <div class="nameItemBotNewMenu">Preguntas Frecuentes</div>
+              </a>	</div>				</div>
+          <div class="contNewMenuClose">
+            <button class="closeNewMenu" type="button"></button>
+          </div>
+        </div>
+      </div>
+      <div class="contNewMenuRight">
+        <div class="contInnerNewMenuRight">
+          <div class="itemNewMenuRight contact" onclick="openContact()" style="background-color:#FFFFFF"></div>
+          <div class="itemNewMenuRight search" style="background-color:#FFFFFF">
+            <div class="itemInnerMenuRight"></div>
+            <div class="contAllSearchHeader">
+              <div class="contInputSearch">
+                <input type="text" class="searchInput" id="searchInput"
+                placeholder="¿Ya sabes qué quieres?">
+              </div>
+              <div class=" outerContResult">
+                <div class="tabsSearch">
+                  <div class="afterMaskTabs"></div>
+                  <div class="tabSearch bold productTab">
+                    Products
+                  </div>
+                </div>
+                <div class="innerContResult isBlog"></div>
+                <div class="innerContResultBlog"></div>
+                <div class="buttonSeeAllCont">
+                  <a class="btn primary bg-complete bold cLight">Ver todos</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button type="button" class="itemNewMenuRight favoriteMenu itemNav bold dib" id="editoonFavoriteMenu" aria-label="Ver favoritos" aria-haspopup="dialog" style="background-color:#FFFFFF">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.4-4.35-9.45-8.35C.85 9.1 2.35 5 6.15 5c2.05 0 3.48 1.1 4.35 2.35C11.37 6.1 12.8 5 14.85 5c3.8 0 5.3 4.1 3.6 7.65C16.4 16.65 12 21 12 21Z"/></svg>
+            <span class="favoriteCount">0</span>
+          </button>
+          <div class="itemNewMenuRight cartMenu cart itemNav bold dib desktop" style="background-color:#FFFFFF">
+            <span class="itemsOnCart">0</span>
+          </div>
+        </div>
+      </div>
+      <div class="contNewMenuCenterIcon">
+
+      </div>
+    </div>
+
+  </header>
+<!-- /EDITOON_SHARED_HEADER -->
+
+  <div id="backgroundBack"></div>
+  <div id="cartBox">
+    <div class="headerCart bg-cv">
+      <div class="closeCart">
+        <div class="arrowBack dib bg-ct"></div>
+        <p class="closeCartText dib cLight">Seguir chismoseando</p>
+      </div>
+      <div class="shopping">
+        <p class="shoppingText cLight bold">Tus Compras (<span id="soppingNumber">0</span>)</p>
+      </div>
+    </div>
+    <div id="innerPopUpCart">
+      <ul class="ulProductsCart"></ul>
+      <div class="finishBuy">
+        <div class="contAllBarBuy">
+          <div class="conBarBuy">
+            <div class="conBarShadowBuyFill"></div>
+            <div class="conBarBuyFill nofill" style="width:0%"></div>
+            <div class="textBarBuyFill">0%</div>
+          </div>
+          <div class="conBarBuyText"><div class="conBarBuyFillText">El total y el costo del envío se confirman por WhatsApp.</div></div>
+        </div>
+        <div class="subtotalCont">
+          <p class="subtotalText">Subtotal <span class="ivaText light">(IVA incluido)</span></p>
+          <p class="subtotalPrice">USD $0.00</p>
+        </div>
+        <p class="scurePay">Pago Seguro</p>
+        <div class="contMinPrice"><p class="textMinPrice">El envío se confirma antes de finalizar el pedido.</p></div>
+        <p class="infoBuy">El costo del envío se calcula al finalizar la compra</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="popUpContact" class="bg-complete">
+    <div class="closeContactPopUp"></div>
+    <div id="formPopUpContainer" class="bg-ct">
+      <div class="headerFormContact bg-ct">
+        <p class="helloForm bold cLight dib">¡Hola!</p>
+        <p class="subtitleContact cLight dib">Cuéntanos <br> ¿en qué podemos ayudarte?</p>
+      </div>
+      <form action="javascript:void(0)" id="formPopUpContact">
+        <label for="name" class="small dib firstLabel labelContact">
+          <p class="textLabel cLight bold">Nombre</p>
+          <input type="text" id="name" name="name" class="cLight inputContact" required>
+        </label>
+        <label for="emailPopUp" class="small dib labelContact">
+          <p class="textLabel cLight bold">Correo electrónico</p>
+          <input type="email" id="emailPopUp" name="emailPopUp" placeholder="Ej: ejemplo@correo.com" class="cLight inputContact" required>
+        </label>
+        <label for="subject" class="large labelContact">
+          <p class="textLabel cLight bold">Asunto</p>
+          <input type="text" id="subject" name="subject" placeholder="Ej: quiero compartir una receta" class="cLight inputContact" required>
+        </label>
+        <label for="message" class="large labelContact">
+          <p class="textLabel cLight bold">Déjanos tu mensaje</p>
+          <textarea id="message" name="message" class="cLight textareaContact" required></textarea>
+        </label>
+        <label for="acceptPrivacy" class="large labelContact lastLabelContact">
+          <input type="checkbox" id="acceptPrivacy" name="acceptPrivacy" class="cLight" required>
+          <div class="overlayCheck bg-ct dib"></div>
+          <p class="textLabel cLight dib">Al enviar este formulario, autorizas a Editoon a usar tus datos para responder a tu consulta.</p>
+        </label>
+        <button type="submit" class="btn secondary bg-complete bold sendContactForm">Enviar</button>
+        <div id="ElementError" class="cLight" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+  <div id="popupPreloader"></div>
+
+  <main id="siteMain" class="mainProducts haveStock pn-bracelet pn-ring" data-ID="0002"
+    style="--bracelet-background:#cfd2da;--bracelet-cloud:#eceef2;background-color:#cfd2da">
+    <section class="contBannerProductSingle">
+      <div class="contCloudsSingle">
+        <div class="cloudSec productScreenCloud-1 cloudSec-1 width-2"></div>
+        <div class="cloudSec productScreenCloud-2 cloudSec-4 width-2"></div>
+        <div class="cloudSec productScreenCloud-3 cloudSec-3 width-2"></div>
+        <div class="cloudSec productScreenCloud-4 cloudSec-3 width-3"></div>
+        <div class="cloudSec productScreenCloud-5 cloudSec-3 width-3"></div>
+        <div class="cloudSec productScreenCloud-6 cloudSec-2 width-2"></div>
+        <div class="cloudSec productScreenCloud-7 cloudSec-3 width-3"></div>
+        <div class="cloudSec productScreenCloud-8 cloudSec-4 width-3"></div>
+      </div>
+      <div class="contImgBannerProductSingle">
+        <div class="detailProductGalCont">
+          <div class="detailSlickCont active" data-color="#cfd2da">
+            <div class="detailSlickImgCont">
+              <img id="pn-ring-image" width="768" height="768" src="assets/2026/11/0002-1.webp"
+                class="attachment-medium_large size-medium_large" alt="Anillo del padre nuestro, acabado plateado"
+                decoding="async" fetchpriority="high">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contDescBannerProductSingle">
+        <div class="contTitlesBannerProductSingle">
+          <p class="pn-product-category">Artículos religiosos</p>
+          <div class="descriptionSingleBannerProductSingle pn-product-title-wrap">
+            <h1 class="pn-product-title">Anillo del padre nuestro</h1>
+          </div>
+          <div class="priceSingleBannerProductSingle">
+            <p class="priceInner bold" data-cart-price="4.99" data-cart-currency="USD">USD $4.99</p>
+            <p class="textInnerPrice light">(IVA Incluido)</p>
+          </div>
+          <p class="descriptionPorductText">Anillo con el padre nuestro y una cruz, disponible en acabado plateado o dorado.</p>
+          <div class="pn-bracelet-actions" aria-label="Acciones del producto">
+            <button type="button" class="pn-bracelet-action pn-bracelet-favorite pn-ring-favorite" aria-pressed="false"
+              aria-label="Agregar anillo a favoritos">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.4-4.35-9.45-8.35C.85 9.1 2.35 5 6.15 5c2.05 0 3.48 1.1 4.35 2.35C11.37 6.1 12.8 5 14.85 5c3.8 0 5.3 4.1 3.6 7.65C16.4 16.65 12 21 12 21Z"/></svg>
+              <span>Favorito</span>
+            </button>
+            <a class="pn-bracelet-action pn-ring-whatsapp" target="_blank" rel="noopener"
+              aria-label="Compartir anillo por WhatsApp">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.7A8.5 8.5 0 0 1 8 18.9L3.5 20l1.2-4.3A8.5 8.5 0 1 1 20.5 11.7Z"/><path d="M8.2 7.4c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.7c.1.3.1.5-.1.7l-.7.8c-.1.2-.1.3 0 .5.5 1 1.2 1.7 2.2 2.2.2.1.4.1.5-.1l.8-1c.2-.2.4-.2.7-.1l1.7.8c.3.1.5.2.5.4 0 .2-.1 1.1-.7 1.7-.5.6-1.3.9-2.1.8-1.1-.2-2.4-.7-3.7-1.7-1.2-.9-2.1-2-2.5-3-.5-1.1-.5-2.1.1-2.9Z"/></svg>
+              <span>Compartir</span>
+            </a>
+          </div>
+          <span class="pn-ring-action-status" aria-live="polite"></span>
+        </div>
+
+        <div class="wave-line"></div>
+        <div class="contFlavorBannerProductSingle pn-bracelet-variants">
+          <div class="optionsContainer">
+            <p class="titleFlavorBannerProductSingle bold">Elige tu acabado</p>
+            <p class="pn-bracelet-current-color">Acabado: <strong id="pn-product-variant-name">Plateado</strong></p>
+            <div class="pn-bracelet-color-options" role="group" aria-label="Acabados disponibles">
+              <button type="button" class="pn-bracelet-color-option pn-ring-option" data-variant="1"
+                aria-label="Acabado plateado" aria-pressed="true">
+                <img src="assets/2026/11/0002-1.webp" alt="" loading="lazy">
+              </button>
+              <button type="button" class="pn-bracelet-color-option pn-ring-option" data-variant="2"
+                aria-label="Acabado dorado" aria-pressed="false">
+                <img src="assets/2026/11/0002-2.webp" alt="" loading="lazy">
+              </button>
+            </div>
+            <div class="pn-ring-sizes">
+              <p class="titleFlavorBannerProductSingle bold">Elige tu talla</p>
+              <p class="pn-bracelet-current-color">Talla: <strong id="pn-product-size-label">Selecciona una talla</strong></p>
+              <div class="pn-ring-size-options" id="pn-ring-size-options" role="group" aria-label="Tallas disponibles"></div>
+              <p class="pn-ring-size-status" aria-live="polite">Selecciona una talla para continuar.</p>
+            </div>
+          </div>
+          <p class="pn-product-stock-status" aria-live="polite"></p>
+        </div>
+        <div class="wave-line"></div>
+
+        <div class="contBtnAddToCartBannerProductSingle">
+          <div class="finishProduct singleProduct">
+            <div class="amountProduct dib" role="group" aria-label="Cantidad">
+              <button type="button" onclick="remove_product_single()" class="amounControl dib subtract bg-ct" aria-label="Disminuir cantidad"></button>
+              <div id="qttyProduct" class="qttyClass amountText dib bold" aria-live="polite">1</div>
+              <button type="button" onclick="add_product_single()" class="amounControl dib plus bg-ct" aria-label="Aumentar cantidad"></button>
+            </div>
+            <button type="button" onclick="add_to_cart(this)" id="addToCartElement"
+              class="btn primary btnDetailProduct bg-ct bold dib" data-qtty="1" data-pid="0002"
+              data-cart-quantity-mode="total" data-customdata="Plateado"
+              aria-label="Agregar anillo del padre nuestro al carrito">Agregar</button>
+          </div>
+        </div>
+
+        <div class="contAditionalBannerProductSingle">
+          <div class="additionalFeatures">
+            <div class="featureAdd">
+              <div class="iconFeatureShipping bg-ct" style="background-image:url(assets/2022/10/06141940/compra-segura-hover.png)"></div>
+              <p class="textFeature shippingText">Compra <br>segura</p>
+            </div>
+            <div class="featureAdd">
+              <div class="tooltip onlyText">
+                <p class="textTooltip">Cotización al confirmar</p>
+                <p class="textTooltip">El valor del envío se confirma antes del pago</p>
+              </div>
+              <div class="iconFeatureShipping bg-ct" style="background-image:url('assets/2022/10/06141940/envíos-nacionales-normal.png')"></div>
+              <p class="textFeature shippingText">Costos<br>de envío</p>
+              <span class="downarrowfeat"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contInfoAdiBannerProductSingle pn-bracelet-info" style="--colorDropProducts:#eceef2">
+          <div class="wave-line"></div>
+          <p class="titleBannerProductSingle info bold">Información</p>
+          <div class="contItemInfoBannerProductSingle">
+            <div class="nameItemInfoBannerProductSingle" data-id="pn-ring-details">
+              <div class="contName">Detalles del producto</div>
+              <div class="plusImage"></div>
+            </div>
+            <div class="contDescItemInfoBannerProductSingle" id="pn-ring-details">
+              <div class="contInnerDescItemBannerProductSingle">
+                <p>Anillo con el padre nuestro y una cruz, disponible en acabado plateado o dorado.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="products-buy-floating-panel" style="background-color:var(--headerBarcolor,#eceef2)">
+      <div class="pbfp-waves" style="mask-image:url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org/2000/svg%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20viewBox%3D%220%200%20200%2030%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M0%2015%20Q16.66%205%2033.33%2015%20T66.66%2015%20T100%2015%20T133.33%2015%20T166.66%2015%20T200%2015%20L200%2030%20L0%2030%20Z%22%20fill%3D%22currentColor%22%2F%3E%3C%2Fsvg%3E');background-color:var(--headerBarcolor,#eceef2)"></div>
+      <div class="pbfp-cont">
+        <img class="pbfp-icon-cont" alt="Anillo del padre nuestro, acabado plateado" src="assets/2026/11/0002-1.webp">
+        <div class="pbfp-text-cont">
+          <p class="pbfp-name">Anillo del padre nuestro</p>
+          <p class="pbfp-price"><span class="act">USD $4.99</span><span class="desc">(IVA Incluido)</span></p>
+        </div>
+        <div style="background-color:var(--blueEditoon)" class="pbfp-plus-cont" role="group" aria-label="Cantidad">
+          <button type="button" onclick="remove_product_single()" class="amounControl dib subtract bg-ct" aria-label="Disminuir cantidad"></button>
+          <div class="qttyClass amountText dib bold" aria-live="polite">1</div>
+          <button type="button" onclick="add_product_single()" class="amounControl dib plus bg-ct" aria-label="Aumentar cantidad"></button>
+        </div>
+        <button type="button" style="background-color:var(--blueEditoon)" onclick="findButtonBuySingleProduct()"
+          class="pbfp-addToCart" data-qtty="1" data-pid="0002" data-customdata="Plateado"
+          data-cart-quantity-mode="total" aria-label="Agregar anillo del padre nuestro al carrito">Agregar</button>
+      </div>
+    </div>
+  </main>
+
+  <section class="sectionPageWorld secSection pn-bracelet-recommendations" id="pn-bracelet-recommendations"
+    aria-label="Productos recomendados">
+    <div class="specialWaves" style="--data-color:#cfd2da;--data-color-hover:#eceef2">
+      <div class="maskWavesPageWorld onda1" style="background-color:#eceef2"></div>
+    </div>
+    <div class="sectionBgColor">
+      <div class="contTitleSliderRelatedProd">
+        <div class="titleSliderRelatedProd">También te puede gustar</div>
+        <div class="subtitleSliderRelatedProd">Explora todos los productos de Editoon</div>
+      </div>
+      <div class="contSliderRelatedProduct">
+        <div class="slickSliderRelatedProd colored" aria-label="Productos recomendados" data-color="#eceef2"></div>
+      </div>
+    </div>
+  </section>
+
+  <div id="galleryFullScreen">
+    <div class="closeGalleryFullScreen"></div>
+    <div class="contInnergalleryFullScreen"></div>
+  </div>
+
+  <!-- EDITOON_SHARED_FOOTER -->
+<footer id="siteFooter">
+  <div class="container containerFooter">
+    <div class="groupItemsFooter dib">
+      <h2 class="titleWhyNotWorld titleFooter bg-ct"></h2>
+
+      <a href="guia-pedido.html"
+      target="_self"
+      class="infotextRastreo btn secondary">Rastrea tu pedido</a>
+
+<p class="copyText footerColorText">© 2026 Editoon</p>
+<p class="copyText footerColorText develop">
+  Desarrollado por <a class="footerColorText" href="https://paperplane.co/" target="_blank" rel="noopener noreferrer">Ediangel</a>
+</p>
+</div>
+<div class="groupItemsFooter dib">
+  <h2 class="titleFooterText bg-ct footerColorText">Explora por categoría</h2>
+  <nav class="footerCategories" aria-label="Categorías de productos">
+    <a href="productos.html">Todos los productos</a>
+    <a href="productos.html#nuevos">Nuevos</a>
+    <a href="productos.html#articulos-religiosos">Artículos religiosos</a>
+    <a href="productos.html#proximamente">Próximamente</a>
+  </nav>
+</div>
+<div class="groupItemsFooter dib">
+  <nav class="politicasNav">
+    <a href="preguntas-frecuentes.html" class="politicasItem footerColorText"
+    target="_blank">Preguntas frecuentes</a>
+  </nav>
+</div>
+<div class="groupItemsFooter dib last">
+  <h2 class="titleFooterText bg-ct footerColorText">¿Quieres más Contenido?</h2>
+  <p class="footerText footerColorText">Síguenos en redes sociales:</p>
+  <nav class="socialNetworks">
+    <a href="https://www.instagram.com/editoon.store/" target="_blank" rel="noopener noreferrer" class="socialIcon ins bg-ct" aria-label="Instagram"></a>
+    <a href="https://www.tiktok.com/@editoon.store" target="_blank" rel="noopener noreferrer" class="socialIcon tk bg-ct" aria-label="TikTok"></a>
+  </nav>
+</div>
+<div class="paymentMethodsFooter">
+</div>
+</div>
+</footer>
+<!-- /EDITOON_SHARED_FOOTER -->
+
+  <script>
+    window.curSection = "general";
+    window.currGeoplugin = { geoplugin_countryCode: "NV" };
+    window.currRegionCookie = "";
+    window.currredirect = "auto";
+    window.requestUri = "anillo-del-padre-nuestro.html";
+    window.queryString = window.location.search.slice(1);
+    window.currSite = "prd";
+  </script>
+  <script src="js/jquery.js"></script>
+  <script src="js/carousel.js"></script>
+  <script src="js/isotope.js"></script>
+  <script src="js/images-loaded.js"></script>
+  <script src="js/product-index.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ring-product.js"></script>
+  <script src="js/legal.js"></script>
+</body>
+</html>

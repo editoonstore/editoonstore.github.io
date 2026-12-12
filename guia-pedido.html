@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    
+<meta charset="UTF-8">
+    <link rel="icon" href="favicon/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="favicon/android-icon-192x192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-icon-180x180.png">
+    <link rel="manifest" href="favicon/manifest.json">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Rastrea tu pedido | Editoon</title>
+	<meta name="description" content="Muy pronto podrás consultar el estado de tu pedido de Editoon. Si necesitas ayuda, contáctanos por WhatsApp." />
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:'Outfit',system-ui,sans-serif;color:#211b5e;background:#B85B62;min-height:100vh;padding:40px 16px 48px;display:flex;flex-direction:column;align-items:center;gap:24px}
+.panel{width:100%;max-width:1040px;background:#f1f0f7;border-radius:28px;padding:32px 36px;display:flex;flex-direction:column;gap:26px}
+.coming-soon{align-items:center;justify-content:center;min-height:320px;text-align:center}
+.coming-soon .sub{max-width:560px;line-height:1.5}
+.coming-soon-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:8px}
+.coming-soon-actions .btn{justify-content:center;min-width:200px}
+.h{font-size:28px;font-weight:800;margin:0}
+.back{display:inline-flex;align-items:center;height:40px;padding:0 18px;border-radius:999px;border:1.5px solid #211b5e;color:#211b5e;font-size:14px;font-weight:700;text-decoration:none}
+.sub{font-size:15px;color:#6b6890;margin:4px 0 0}
+.lbl{font-size:15px;font-weight:700;display:block;margin-bottom:8px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.input{flex:1 1 240px;height:52px;border:1px solid #d6d3e6;border-radius:14px;padding:0 18px;font:inherit;font-size:17px;background:#fff;color:#211b5e}
+.btn,.btnGhost{height:52px;padding:0 30px;border:2px solid rgba(255,255,255,.92);border-radius:999px;background:linear-gradient(135deg,#ff9da5,#ff8590);color:#8a4444;font:inherit;font-size:16px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none;box-shadow:0 4px 0 #d85d71,0 8px 18px rgba(216,93,113,.22);transition:transform .14s cubic-bezier(.2,.8,.2,1),box-shadow .14s ease;-webkit-tap-highlight-color:transparent}
+.btnGhost{background:linear-gradient(135deg,#ff9da5,#ff8590);color:#8a4444}
+.coming-soon-actions .btn:hover{transform:translateY(-2px);background:linear-gradient(135deg,#ff8590,#f16f87);box-shadow:0 6px 0 #d85d71,0 12px 22px rgba(216,93,113,.28)}
+.coming-soon-actions .btn:active{transition:none;transform:translateY(4px) scale(.98);box-shadow:0 0 0 #d85d71,0 3px 8px rgba(216,93,113,.22),inset 0 2px 4px rgba(130,38,61,.18)}
+.coming-soon-actions .btn:focus-visible{outline:3px solid #d85d71;outline-offset:3px}
+.top{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
+.search{flex:1 1 380px}
+.ship{flex:0 0 340px;align-self:flex-start;background:#fff;border-radius:18px;padding:20px 22px;display:flex;flex-direction:column;gap:10px;font-size:14px}
+.ship .t{font-weight:700;margin-bottom:2px}
+.r{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.r span{color:#4a4680;text-align:right}
+.div{height:1px;background:#e0dded}
+.notice{margin:0;font-size:16px;font-weight:600;color:#211b5e}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#211b5e;color:#fff;border-radius:999px;padding:7px 16px;font-size:14px;font-weight:700}
+.pill::before{content:"";width:8px;height:8px;border-radius:50%;background:#fff}
+.status{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.eta{font-size:15px;color:#4a4680}
+.eta b{display:block;font-size:22px;font-weight:800;color:#211b5e}
+.track{position:relative;display:grid;grid-template-columns:repeat(3,1fr)}
+.track::before{content:"";position:absolute;top:21px;left:16.6%;right:16.6%;height:6px;border-radius:6px;background:#d6d3e6}
+.track::after{content:"";position:absolute;top:21px;left:16.6%;width:66.6%;height:6px;border-radius:6px;background:#211b5e}
+.node{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.dot{width:42px;height:42px;border-radius:50%;background:#211b5e;border:4px solid #f1f0f7;display:flex;align-items:center;justify-content:center}
+.dot svg{width:18px;height:18px}
+.dot.now{background:#fff;box-shadow:0 0 0 2px #211b5e}
+.dot.off{background:#d6d3e6;border-color:#f1f0f7}
+.node h3{margin:0;font-size:16px;font-weight:700}
+.node p{margin:0;font-size:13px;color:#6b6890}
+.node.off h3{color:#8d8ab0}
+.guide{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;background:#d6d3e6;border-radius:18px;padding:18px 22px;font-size:16px}
+.guide b{font-weight:800}
+.tl-title{font-size:15px;font-weight:700;margin:0 0 12px}
+.tl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
+.tl li{position:relative;display:grid;grid-template-columns:12px 1fr;gap:16px;font-size:15px;font-weight:500}
+.tl li::before{content:"";width:10px;height:10px;border-radius:50%;background:#211b5e;margin-top:6px}
+.tl li:not(:last-child)::after{content:"";position:absolute;left:5px;top:20px;bottom:-14px;width:2px;background:#d6d3e6}
+.tl li.cur::before{background:#fff;box-shadow:0 0 0 2px #211b5e,0 0 0 6px #d6d3e6}
+.tl .now-tag{display:inline-block;margin-left:8px;font-size:12px;font-weight:700;background:#211b5e;color:#fff;border-radius:999px;padding:2px 10px;vertical-align:middle}
+.tl small{display:block;font-size:13px;color:#6b6890;font-weight:400;margin-top:2px}
+.help{background:#fff;border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:8px;align-self:start}
+.help strong{font-size:16px}
+.help p{margin:0;font-size:14px;color:#6b6890}
+.link{margin-top:6px;display:inline-flex;align-items:center;justify-content:center;height:48px;border-radius:14px;background:#211b5e;color:#fff;font-weight:700;font-size:15px;text-decoration:none}
+.bottom{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:start}
+.brandLogo{display:block;width:112px;max-width:32vw;height:auto;margin:0 auto}
+@media (prefers-reduced-motion: reduce){
+.coming-soon-actions .btn{transition:none}
+}
+@media (max-width:760px){
+.panel{padding:22px 18px}.h{font-size:24px}
+.track{display:flex;flex-direction:column;gap:0}
+.track::before,.track::after{display:none}
+.node{flex-direction:row;text-align:left;gap:14px;position:relative;padding-bottom:30px;align-items:center}
+.node:last-child{padding-bottom:0}
+.node:not(:last-child)::after{content:"";position:absolute;left:17px;top:40px;bottom:0;width:4px;background:#d6d3e6;z-index:0}
+.dot{width:38px;height:38px;flex-shrink:0;margin:0}
+.dot.now{border-color:#211b5e;box-shadow:none}
+.bottom{grid-template-columns:1fr}.btn{width:100%}
+}
+</style>
+<link rel="canonical" href="guia-pedido.html">
+</head>
+<body>
+<section class="panel coming-soon" aria-labelledby="tracking-title">
+  <span class="pill">Próximamente</span>
+  <h1 id="tracking-title" class="h">Rastrea tu pedido</h1>
+  <p class="sub">Estamos preparando esta opción. Muy pronto podrás consultar aquí el estado de tu pedido.</p>
+  <nav class="coming-soon-actions" aria-label="Opciones de ayuda">
+    <a class="btn" href="https://wa.me/584125635413?text=Hola%2C%20necesito%20ayuda%20con%20mi%20pedido."
+      target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp</a>
+    <a class="btn btnGhost" href="index.html">Volver a la tienda</a>
+  </nav>
+</section>
+<img class="brandLogo" src="icons/Header/v3/logo_menu_m.png" alt="Editoon" width="140" height="149">
+</body>
+
+</html>
