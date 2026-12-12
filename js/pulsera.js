@@ -300,7 +300,7 @@
 
   var siteRoot = window.EDITOON_SITE_ROOT || new URL(".", window.location.href).href;
   candidates.forEach(function (product) {
-    var productUrl = new URL(product.slug + ".html", siteRoot);
+    var productUrl = new URL(product.slug, siteRoot);
     productUrl.searchParams.set(product.variantQuery, product.variantId);
     var href = productUrl.href;
     var colors = product;

@@ -319,7 +319,7 @@
   recommendedProducts.forEach(function (recommendation) {
     var recommendedProduct = recommendation.product;
     var variant = recommendation.variant;
-    var productUrl = new URL(recommendedProduct.slug + ".html", siteRoot);
+    var productUrl = new URL(recommendedProduct.slug, siteRoot);
     productUrl.searchParams.set(
       recommendedProduct.variantQuery || "variant",
       variant.id

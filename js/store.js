@@ -2623,7 +2623,7 @@ function normalizeSearchText(value) {
 function getLocalSearchProducts(query) {
     const terms = normalizeSearchText(query).split(/\s+/).filter(Boolean);
     const products = Array.isArray(window.EDITOON_PRODUCTS) ? window.EDITOON_PRODUCTS : [];
-    const siteRoot = window.EDITOON_SITE_ROOT || new URL("index.html", window.location.href);
+    const siteRoot = window.EDITOON_SITE_ROOT || new URL(".", window.location.href);
 
     return products
         .filter((product) =>
@@ -2634,7 +2634,7 @@ function getLocalSearchProducts(query) {
             ),
         )
         .map((product) => ({
-            link: new URL(`${product.slug}.html`, siteRoot).href,
+            link: new URL(product.slug, siteRoot).href,
             image: product.image ? new URL(product.image, siteRoot).href : "",
             name1: product.displayName || product.name,
             name2: product.subtitle || "",
@@ -6633,7 +6633,7 @@ function productCardEventsListener(){
             copy.appendChild(subtitle);
             var open = document.createElement("a");
             open.className = "editoon-favorite-open";
-            var productUrl = new URL(product.slug + ".html", window.EDITOON_SITE_ROOT || new URL(".", window.location.href));
+            var productUrl = new URL(product.slug, window.EDITOON_SITE_ROOT || new URL(".", window.location.href));
             productUrl.searchParams.set(product.variantQuery || "variant", variantId);
             open.href = productUrl.href;
             open.textContent = "Ver producto";

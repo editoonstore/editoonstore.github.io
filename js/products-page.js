@@ -95,7 +95,7 @@
       var link = document.createElement("a");
       link.className = "bgCardProductItemColor";
       link.href = new URL(
-        product.slug + ".html?" + (product.variantQuery || "variant") + "=" + variant.id,
+        product.slug + "?" + (product.variantQuery || "variant") + "=" + variant.id,
         siteRoot
       ).href;
       link.setAttribute(
