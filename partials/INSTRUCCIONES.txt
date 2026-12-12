@@ -1,0 +1,39 @@
+ENCABEZADO Y PIE COMPARTIDOS
+
+Edita header.html para cambiar el encabezado de navegacion.
+Edita footer.html para cambiar el pie de pagina.
+
+Despues de guardar los cambios, haz doble clic en:
+Actualizar encabezado y pie.bat
+
+El programa actualiza las paginas HTML de este sitio. No necesitas
+abrirlas con PHP ni instalar paquetes adicionales. Los archivos siguen
+abriendose como HTML local.
+
+Para crear una pagina nueva, copia una pagina existente que ya tenga los
+marcadores EDITOON_SHARED_HEADER y EDITOON_SHARED_FOOTER, cambia el
+contenido de la pagina y ejecuta el actualizador. Tambien puedes incluir
+un encabezado y un pie completos; el actualizador los reemplazara por las
+plantillas compartidas.
+
+No edites el encabezado ni el pie repetidos dentro de cada pagina: esos
+bloques se regeneran. Edita siempre las plantillas de esta carpeta.
+
+El archivo layout_backups.json guarda las versiones originales para
+permitir restaurarlas con:
+py -3 build_shared_layout.py --restore
+
+INVENTARIO DE LA TIENDA
+
+La tienda pública conserva solamente la pulsera. Edita sus variantes en
+js/product-index.js y cambia el campo stock de cada color:
+- null significa que no configuraste el stock y no permite agregar al carrito.
+- 0 marca ese color agotado y bloquea agregarlo al carrito.
+- Un entero mayor que cero indica las unidades disponibles y limita el carrito.
+
+La página de Productos muestra las variantes en una cuadrícula vertical.
+Usa category: "accessories" para indicar que es un accesorio y isNew: true
+para que aparezca también en el filtro "Nuevos".
+
+Los pedidos se envían por WhatsApp y no descuentan existencias automáticamente.
+Después de confirmar una venta, actualiza el stock en el JS y publica el sitio.

@@ -1,0 +1,119 @@
+<header id="siteHeader" class="{{HEADER_CLASS}}" style="position:sticky;top:0;background-color:#89379c">
+    <!-- <div class="logoPnHeader"></div> -->
+
+    <div class="container containerHeader">
+      <div class="contNewMenuPage" style="{{HEADER_BAR_STYLE}}">
+        <div class="contHorizontalBar">
+          <div class="menu-mob-ico"></div>
+          <a class="horizontalBarLink 1" href="{{SITE_PREFIX}}index.html" rel="noopener noreferrer">
+            <div>
+              <p>Inicio</p>
+            </div>
+          </a>
+          <div class="horizontalBarLink cat">
+            <p>Productos</p>
+          </div>
+          <a class="horizontalBarLink" href="{{SITE_PREFIX}}guia-pedido.html" rel="noopener noreferrer">
+            <div>
+              <p>Rastrea tu pedido</p>
+            </div>
+          </a>
+        </div>
+        <div class="horizontalBarLink cat cont-menu-btn-mov">
+          <div class="menu-burger"></div>
+          <div class="menu-mob-ico"></div>
+        </div>
+        <div class="contSubMenu">
+          <div class="itemsSubMenuCont">
+            <div class="contNameItemInnerNewMenuPage onlyMobileItem" data-id="itemMenu_0">
+              <a href="{{SITE_PREFIX}}index.html" class="nameItemInnerNewMenuPage">Inicio</a>
+
+            </div>	<div class="contNameItemInnerNewMenuPage onlyMobileItem productsNewMenu" id="viewAllMobile">
+              <a href="javascript:void(0)" class="nameItemInnerNewMenuPage">
+                Productos
+              </a>
+              <div class="contIconItemInnerNewMenuPage">
+                <div class="iconItemInnerNewMenuPage"></div>
+              </div>
+            </div>
+            <div class="contenedormamei">
+              <div class="contNameItemInnerNewMenuPage" data-id="itemMenu_2">
+                <a href="{{SITE_PREFIX}}productos.html" class="nameItemInnerNewMenuPage">Todos</a>
+              </div>
+              <div class="contNameItemInnerNewMenuPage" data-id="itemMenu_new">
+                <a href="{{SITE_PREFIX}}productos.html#nuevos" class="nameItemInnerNewMenuPage">Nuevos</a>
+              </div>
+              <div class="contNameItemInnerNewMenuPage" data-id="itemMenu_anime">
+                <a href="{{SITE_PREFIX}}productos.html#anime-cultura-pop" class="nameItemInnerNewMenuPage">Anime y cultura pop</a>
+              </div>
+              <div class="contNameItemInnerNewMenuPage" data-id="itemMenu_fashion">
+                <a href="{{SITE_PREFIX}}productos.html#moda-accesorios" class="nameItemInnerNewMenuPage">Moda y accesorios</a>
+              </div>
+              <div class="contNameItemInnerNewMenuPage" data-id="itemMenu_home">
+                <a href="{{SITE_PREFIX}}productos.html#hogar-decoracion" class="nameItemInnerNewMenuPage">Hogar y decoración</a>
+              </div>
+              <div class="contNameItemInnerNewMenuPage" data-id="itemMenu_religious">
+                <a href="{{SITE_PREFIX}}productos.html#articulos-religiosos" class="nameItemInnerNewMenuPage">Artículos religiosos</a>
+              </div>
+              <div class="contNameItemInnerNewMenuPage" data-id="itemMenu_gifts">
+                <a href="{{SITE_PREFIX}}productos.html#regalos-novedades" class="nameItemInnerNewMenuPage">Regalos y novedades</a>
+              </div>
+              <div class="contNameItemInnerNewMenuPage" data-id="itemMenu_gaming">
+                <a href="{{SITE_PREFIX}}productos.html#gaming-entretenimiento" class="nameItemInnerNewMenuPage">Gaming y entretenimiento</a>
+              </div>
+              <div class="contNameItemInnerNewMenuPage" data-id="itemMenu_upcoming">
+                <a href="{{SITE_PREFIX}}productos.html#proximamente" class="nameItemInnerNewMenuPage">Próximamente</a>
+              </div>
+            </div> 
+            <div class="contBotNewMenu"> <a href="{{SITE_PREFIX}}guia-pedido.html" class="contItemBotNewMenu">
+                <div class="iconItemBotNewMenu" style="background-image: url('{{ASSET_PREFIX}}assets/2026/10/Rastrea.png');"></div>
+                <div class="nameItemBotNewMenu">Rastrea tu pedido</div>
+              </a>		<a href="{{SITE_PREFIX}}preguntas-frecuentes.html" class="contItemBotNewMenu">
+                <div class="iconItemBotNewMenu" style="background-image: url('{{ASSET_PREFIX}}assets/2026/10/Preguntas-F.png');"></div>
+                <div class="nameItemBotNewMenu">Preguntas Frecuentes</div>
+              </a>	</div>				</div>
+          <div class="contNewMenuClose">
+            <button class="closeNewMenu" type="button"></button>
+          </div>
+        </div>
+      </div>
+      <div class="contNewMenuRight">
+        <div class="contInnerNewMenuRight">
+          <div class="itemNewMenuRight contact" onclick="openContact()" style="background-color:#FFFFFF"></div>
+          <div class="itemNewMenuRight search" style="background-color:#FFFFFF">
+            <div class="itemInnerMenuRight"></div>
+            <div class="contAllSearchHeader">
+              <div class="contInputSearch">
+                <input type="text" class="searchInput" id="searchInput"
+                placeholder="¿Ya sabes qué quieres?">
+              </div>
+              <div class=" outerContResult">
+                <div class="tabsSearch">
+                  <div class="afterMaskTabs"></div>
+                  <div class="tabSearch bold productTab">
+                    Products
+                  </div>
+                </div>
+                <div class="innerContResult isBlog"></div>
+                <div class="innerContResultBlog"></div>
+                <div class="buttonSeeAllCont">
+                  <a class="btn primary bg-complete bold cLight">Ver todos</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button type="button" class="itemNewMenuRight favoriteMenu itemNav bold dib" id="editoonFavoriteMenu" aria-label="Ver favoritos" aria-haspopup="dialog" style="background-color:#FFFFFF">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.4-4.35-9.45-8.35C.85 9.1 2.35 5 6.15 5c2.05 0 3.48 1.1 4.35 2.35C11.37 6.1 12.8 5 14.85 5c3.8 0 5.3 4.1 3.6 7.65C16.4 16.65 12 21 12 21Z"/></svg>
+            <span class="favoriteCount">0</span>
+          </button>
+          <div class="itemNewMenuRight cartMenu cart itemNav bold dib desktop" style="background-color:#FFFFFF">
+            <span class="itemsOnCart">0</span>
+          </div>
+        </div>
+      </div>
+      <div class="contNewMenuCenterIcon">
+
+      </div>
+    </div>
+
+  </header>
